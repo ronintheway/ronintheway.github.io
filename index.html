@@ -41,7 +41,7 @@ nav .r a{text-decoration:none;font-weight:600;font-size:15px}
 .art::before{content:"";position:absolute;inset:6%;border-radius:50%;background:var(--red)}
 .art img{position:relative;width:92%;height:auto;margin-top:18%}
 .art::after{content:"";position:absolute;left:4%;right:4%;bottom:1%;height:4px;background:var(--ink)}
-@media(max-width:760px){.hero{grid-template-columns:1fr}.art{order:-1;max-width:420px;width:100%;margin:0 auto}}
+@media(max-width:760px){.hero{grid-template-columns:1fr;gap:8px;padding-top:4px}.art{order:-1;max-width:min(420px,60vw);width:100%;margin:0 auto}.hero h1{font-size:clamp(48px,14vw,72px)}.hero p{font-size:17px;margin:10px 0 18px}}
 </style>
 <nav>
   <a class="logo" href="#top">RONIN <b>·</b> THE WAY</a>
