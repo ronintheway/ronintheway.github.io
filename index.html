@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ronin · The Way</title>
+<meta name="claude:search" content="One-page website for Ronin · The Way, an animated series about a modern ronin who travels by motorcycle and trains in martial arts along the way. The page shows the hero rider on a red sun, the full Season 1 film, the three seasons, who Ronin is, a welcome for people who scanned a sticker, and contact links. Bilingual English/Spanish with a language switch. Cream paper, red sun and black ink, like a poster.">
+<meta name="description" content="A modern ronin. One motorcycle. The roads and mats that teach. An animated series.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f2ebda,#15130f);--ink:light-dark(#141416,#f2ebda);--soft:light-dark(#5a5650,#b9b0a0);--red:#d63c2e;--band:light-dark(#141416,#0b0a08);--bandink:#f2ebda;--line:light-dark(#d9cfb8,#2c2822)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Anton,Impact,sans-serif;font-weight:400;line-height:1.05;margin:0}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:999px;background:var(--red);color:#fff;font-weight:600;text-decoration:none}
+.btn.ghost{background:none;border:2px solid currentColor;color:inherit}
+button:focus-visible,a:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+nav{display:flex;justify-content:space-between;align-items:center;padding:14px 20px;max-width:1180px;margin:0 auto}
+.logo{font-family:Anton,sans-serif;font-size:22px;text-decoration:none;letter-spacing:.02em}
+.logo b{color:var(--red);font-weight:400}
+nav .r{display:flex;gap:16px;align-items:center}
+nav .r a{text-decoration:none;font-weight:600;font-size:15px}
+#lang{min-height:44px;min-width:56px;border:2px solid var(--ink);background:none;color:var(--ink);border-radius:999px;font:600 14px Inter,sans-serif;cursor:pointer}
+@media(max-width:620px){nav .r a{display:none}}
+.hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:24px;align-items:center;padding:20px 20px 56px;max-width:1180px;margin:0 auto}
+.hero h1{font-size:clamp(56px,10vw,120px)}
+.hero h1 span{display:block;color:var(--red);font-size:.42em;margin-top:6px}
+.hero p{font-size:19px;color:var(--soft);max-width:30em;margin:18px 0 26px}
+.hero .cta{display:flex;gap:12px;flex-wrap:wrap}
+.art{position:relative;aspect-ratio:1;display:grid;place-items:center}
+.art::before{content:"";position:absolute;inset:6%;border-radius:50%;background:var(--red)}
+.art img{position:relative;width:92%;height:auto;margin-top:18%}
+.art::after{content:"";position:absolute;left:4%;right:4%;bottom:9%;height:4px;background:var(--ink)}
+@media(max-width:760px){.hero{grid-template-columns:1fr}.art{order:-1;max-width:420px;width:100%;margin:0 auto}}
+</style>
+<nav>
+  <a class="logo" href="#top">RONIN <b>·</b> THE WAY</a>
+  <div class="r">
+    <a href="#film" data-en="Film" data-es="Película">Film</a>
+    <a href="#seasons" data-en="Seasons" data-es="Temporadas">Seasons</a>
+    <a href="#ronin" data-en="Who is Ronin" data-es="Quién es Ronin">Who is Ronin</a>
+    <button id="lang" aria-label="Cambiar idioma / Change language">ES</button>
+  </div>
+</nav>
+<header class="hero" id="top">
+  <div>
+    <h1>RONIN<span>· THE WAY ·</span></h1>
+    <p data-en="A modern ronin. One motorcycle. The roads and the mats that teach — an animated series, one lesson at a time." data-es="Un ronin moderno. Una moto. Los caminos y los tatamis que enseñan: una serie animada, una lección a la vez.">A modern ronin. One motorcycle. The roads and the mats that teach — an animated series, one lesson at a time.</p>
+    <div class="cta">
+      <a class="btn" href="https://youtu.be/9pOUU-MmLHg" data-en="Watch the Season 1 film" data-es="Ver la película de la T1" data-pre-en="Film premieres Dec 27" data-pre-es="La película se estrena el 27/12">Film premieres Dec 27</a>
+      <a class="btn ghost" href="https://www.youtube.com/@ronin.theway" data-en="Subscribe on YouTube" data-es="Suscribite en YouTube">Subscribe on YouTube</a>
+    </div>
+  </div>
+  <div class="art"><img src="rider.png" alt="Ronin riding his motorcycle in front of a red sun" width="575" height="505"></div>
+</header>
+
+<style>
+.film{background:var(--band);color:var(--bandink);padding:64px 0}
+.film .wrap{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:36px;align-items:center}
+.film h2{font-size:clamp(34px,5vw,52px)}
+.film p{color:#c9c0ae;margin:14px 0 22px}
+.thumb{display:block;position:relative;border-radius:10px;overflow:hidden;aspect-ratio:16/9}
+.thumb img{width:100%;height:100%;object-fit:cover;display:block}
+.thumb span{position:absolute;inset:auto auto 16px 16px;background:var(--red);color:#fff;font-weight:600;padding:10px 16px;border-radius:999px}
+.meta{display:flex;gap:22px;flex-wrap:wrap;font-size:15px;color:#c9c0ae}
+.meta b{display:block;font-family:Anton,sans-serif;font-weight:400;font-size:30px;color:var(--bandink)}
+@media(max-width:760px){.film .wrap{grid-template-columns:1fr}}
+</style>
+<section class="film" id="film">
+  <div class="wrap">
+    <a class="thumb" href="https://youtu.be/9pOUU-MmLHg"><img src="film.jpg" alt="Season 1 film thumbnail: Fear rides too" loading="lazy"><span data-en="▶ Play on YouTube" data-es="▶ Ver en YouTube" data-pre-en="Premieres Dec 27 · 9:00 CT" data-pre-es="Estreno 27 de diciembre · 9:00 (Chicago)">Premieres Dec 27 · 9:00 CT</span></a>
+    <div>
+      <h2 data-en="Fear doesn't leave before you go. It leaves as you ride." data-es="El miedo no se va antes de salir. Se va mientras andás.">Fear doesn't leave before you go. It leaves as you ride.</h2>
+      <p data-en="Season 1, complete: from Chicago to the Arctic Ocean, carrying Musashi's Book of Five Rings — earth, water, fire, wind and the void." data-es="La temporada 1 completa: de Chicago al océano Ártico, con El libro de los cinco anillos de Musashi: tierra, agua, fuego, viento y vacío.">Season 1, complete: from Chicago to the Arctic Ocean, carrying Musashi's Book of Five Rings — earth, water, fire, wind and the void.</p>
+      <div class="meta"><div><b>8</b><span data-en="episodes" data-es="episodios">episodes</span></div><div><b>8:12</b><span data-en="minutes" data-es="minutos">minutes</span></div><div><b>5</b><span data-en="rings" data-es="anillos">rings</span></div></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.seasons{padding:72px 0}
+.seasons h2,.ronin h2,.sticker h2,.contact h2{font-size:clamp(34px,5vw,52px);margin-bottom:28px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:22px}
+.card{background:light-dark(#fffaf0,#1e1b16);border:1px solid var(--line);border-radius:12px;overflow:hidden;text-decoration:none;display:flex;flex-direction:column}
+.card img{width:100%;aspect-ratio:1;object-fit:cover;display:block}
+.card div{padding:18px 20px 22px}
+.card small{color:var(--red);font-weight:600;font-size:14px}
+.card h3{font-size:28px;margin:6px 0 8px}
+.card p{margin:0;color:var(--soft);font-size:16px}
+</style>
+<section class="seasons" id="seasons">
+  <div class="wrap">
+    <h2 data-en="Three seasons, three roads" data-es="Tres temporadas, tres caminos">Three seasons, three roads</h2>
+    <div class="grid" id="cards"></div>
+  </div>
+</section>
+
+<style>
+.ronin{background:var(--red);color:#fff;padding:72px 0}
+.ronin .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px}
+.ronin p{font-size:18px;margin:0 0 14px}
+.code{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.code li{background:rgba(0,0,0,.18);border-radius:10px;padding:14px 18px;font-weight:600}
+@media(max-width:760px){.ronin .wrap{grid-template-columns:1fr}}
+</style>
+<section class="ronin" id="ronin">
+  <div class="wrap">
+    <div>
+      <h2 data-en="Who is Ronin" data-es="Quién es Ronin">Who is Ronin</h2>
+      <p data-en="A black belt from Patagonia who teaches others to fight together — and still travels alone. A master of the body. Something in his spirit is still learning." data-es="Un cinturón negro de la Patagonia que enseña a pelear en equipo, y todavía viaja solo. Maestro del cuerpo. Algo en su espíritu todavía está aprendiendo.">A black belt from Patagonia who teaches others to fight together — and still travels alone. A master of the body. Something in his spirit is still learning.</p>
+      <p data-en="Every episode is one road, one mat, one lesson he writes in his diary." data-es="Cada episodio es un camino, un tatami y una lección que escribe en su diario.">Every episode is one road, one mat, one lesson he writes in his diary.</p>
+    </div>
+    <ul class="code" id="code"></ul>
+  </div>
+</section>
+
+<style>
+.sticker{padding:72px 0}
+.sticker .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:40px;align-items:center}
+.sticker p{color:var(--soft);margin:0 0 14px}
+.badge{justify-self:center;width:min(240px,70%);aspect-ratio:2/3;border:4px solid var(--ink);border-radius:20px;display:grid;place-items:center;text-align:center;padding:18px;background:light-dark(#fffaf0,#1e1b16)}
+.badge img{width:100%;height:auto}
+.badge b{font-family:Anton,sans-serif;font-weight:400;font-size:34px;display:block}
+.badge i{color:var(--red);font-style:normal;font-family:Anton,sans-serif}
+@media(max-width:760px){.sticker .wrap{grid-template-columns:1fr}}
+</style>
+<section class="sticker" id="sticker">
+  <div class="wrap">
+    <div class="badge"><div><img src="rider.png" alt="" loading="lazy"><b>RONIN</b><i>· THE WAY ·</i></div></div>
+    <div>
+      <h2 data-en="Found a sticker? Welcome." data-es="¿Encontraste un sticker? Bienvenido.">Found a sticker? Welcome.</h2>
+      <p data-en="Somebody on the road or on the mat thought you'd like this. Start with the Season 1 film, then pick a road." data-es="Alguien en la ruta o en el tatami pensó que te iba a gustar. Empezá por la película de la temporada 1 y después elegí un camino.">Somebody on the road or on the mat thought you'd like this. Start with the Season 1 film, then pick a road.</p>
+      <p data-en="Stickers are handed out by hand — at gas stations, open mats and academies. If you have one, stick it where the road can see it." data-es="Los stickers se reparten a mano, en estaciones de servicio, open mats y academias. Si tenés uno, pegalo donde lo vea el camino.">Stickers are handed out by hand — at gas stations, open mats and academies. If you have one, stick it where the road can see it.</p>
+      <a class="btn" href="https://youtu.be/9pOUU-MmLHg" data-en="Start here" data-es="Empezá acá" data-pre-en="Start here — film premieres Dec 27" data-pre-es="Empezá acá: estreno el 27/12">Start here — film premieres Dec 27</a>
+    </div>
+  </div>
+</section>
+
+<style>
+.contact{background:var(--band);color:var(--bandink);padding:64px 0 40px}
+.contact p{color:#c9c0ae;max-width:40em}
+.links{display:flex;flex-wrap:wrap;gap:12px;margin:24px 0 40px}
+.links a{border:2px solid #f2ebda;border-radius:999px;padding:12px 20px;text-decoration:none;font-weight:600;min-height:48px;display:inline-flex;align-items:center}
+footer{border-top:1px solid #2c2822;padding-top:18px;font-size:14px;color:#8f877a;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+footer b{color:var(--red);font-weight:400;font-family:Anton,sans-serif;font-size:20px}
+</style>
+<section class="contact" id="contact">
+  <div class="wrap">
+    <h2 data-en="Academies, riders, collaborations" data-es="Academias, motociclistas, colaboraciones">Academies, riders, collaborations</h2>
+    <p data-en="Want Ronin to visit your mat, your route or your project? Write to the address below or through any of our channels." data-es="¿Querés que Ronin pase por tu tatami, tu ruta o tu proyecto? Escribí a este correo o por cualquiera de nuestros canales.">Want Ronin to visit your mat, your route or your project? Write to the address below or through any of our channels.</p>
+    <p><a href="mailto:ronin@ronintheway.com" style="font-family:Anton,sans-serif;font-size:clamp(24px,4vw,36px);color:#f2ebda">ronin@ronintheway.com</a></p>
+    <div class="links">
+      <a href="https://www.youtube.com/@ronin.theway">YouTube</a>
+      <a href="https://www.instagram.com/ronin.theway/">Instagram · @ronin.theway</a>
+      <a href="https://www.facebook.com/profile.php?id=61597163206913">Facebook</a>
+    </div>
+    <footer><span>© 2026 Ronin · The Way</span><b>道</b></footer>
+  </div>
+</section>
+
+<script>
+{
+  const S=[
+    {img:'s1.jpg',tag:{en:'Season 1 · English',es:'Temporada 1 · inglés'},t:{en:'Chicago → Arctic Ocean',es:'Chicago → océano Ártico'},d:{en:"Musashi's Book of Five Rings, ridden north to Tuktoyaktuk.",es:'El libro de los cinco anillos de Musashi, rumbo norte hasta Tuktoyaktuk.'},url:'https://youtu.be/9pOUU-MmLHg'},
+    {img:'s2.jpg',tag:{en:'Season 2 · Spanish, English subtitles',es:'Temporada 2 · español, subtítulos en inglés'},t:{en:'Ruta 40: Cabo Vírgenes → La Quiaca',es:'Ruta 40: Cabo Vírgenes → La Quiaca'},d:{en:'Martín Fierro along the Andes, from the southern tip of Argentina to the border with Bolivia.',es:'El Martín Fierro a lo largo de la cordillera, del extremo sur de la Argentina hasta el límite con Bolivia.'},url:'https://www.youtube.com/@ronin.theway'},
+    {img:'s3.jpg',tag:{en:'Season 3 · Portuguese · coming Feb 10',es:'Temporada 3 · portugués · desde el 10 de feb'},t:{en:'Brazil: Belém → Rio',es:'Brasil: Belém → Río'},d:{en:'Ronin follows the trail of the man who brought jiu-jitsu to Brazil.',es:'Ronin sigue el rastro del hombre que llevó el jiu-jitsu a Brasil.'},url:'https://www.youtube.com/@ronin.theway'}
+  ];
+  const C={en:['Falling is free. Getting up is the training.','A millimeter a day is still a road.','The strongest on the mat makes his partner better.','You asked for rain. The mud came with it.'],es:['Caer es gratis. Levantarse es el entrenamiento.','Un milímetro por día también es camino.','El más fuerte del tatami es el que hace mejor al compañero.','Pediste lluvia. El barro viene incluido.']};
+  const esc=s=>s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  function render(l){
+    document.getElementById('cards').innerHTML=S.map(s=>`<a class="card" href="${s.url}"><img src="${s.img}" alt="" loading="lazy"><div><small>${esc(s.tag[l])}</small><h3>${esc(s.t[l])}</h3><p>${esc(s.d[l])}</p></div></a>`).join('');
+    document.getElementById('code').innerHTML=C[l].map(x=>`<li>${esc(x)}</li>`).join('');
+    const live=Date.now()>=Date.parse('2026-12-27T15:00:00Z');
+    document.querySelectorAll('[data-en]').forEach(e=>{const k='pre'+l[0].toUpperCase()+l[1];e.textContent=(!live&&e.dataset[k])?e.dataset[k]:e.dataset[l]});
+    document.documentElement.lang=l;
+    document.getElementById('lang').textContent=l==='en'?'ES':'EN';
+  }
+  let lang='en';
+  try{lang=localStorage.getItem('ronin_lang')||((navigator.language||'').startsWith('es')?'es':'en')}catch(e){}
+  render(lang);
+  document.getElementById('lang').addEventListener('click',()=>{lang=lang==='en'?'es':'en';try{localStorage.setItem('ronin_lang',lang)}catch(e){}render(lang)});
+}
+</script>
+</body>
+</html>
