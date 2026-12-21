@@ -182,6 +182,7 @@ footer b{color:var(--red);font-weight:400;font-family:Anton,sans-serif;font-size
     document.getElementById('code').innerHTML=C[l].map(x=>`<li>${esc(x)}</li>`).join('');
     const live=Date.now()>=Date.parse('2026-12-27T15:00:00Z');
     document.querySelectorAll('[data-en]').forEach(e=>{const k='pre'+l[0].toUpperCase()+l[1];e.textContent=(!live&&e.dataset[k])?e.dataset[k]:e.dataset[l]});
+    if(!live)document.querySelectorAll('a[href*="9pOUU-MmLHg"]').forEach(a=>a.href='https://www.youtube.com/@ronin.theway');
     document.documentElement.lang=l;
     document.getElementById('lang').textContent=l==='en'?'ES':'EN';
   }
