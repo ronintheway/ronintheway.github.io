@@ -54,12 +54,13 @@ button{font:inherit;color:inherit;cursor:pointer}
 .open .top nav{visibility:visible;opacity:1}
 .open .mark{opacity:1}
 .open{overflow:hidden}}
-.hero{min-height:min(100svh,980px);display:flex;flex-direction:column;justify-content:space-between;gap:48px;padding:clamp(110px,15vw,230px) var(--pad) clamp(40px,5vw,64px);background:var(--night) url(portada.jpg) 72% 46%/cover no-repeat}
+.hero{min-height:min(100svh,980px);display:flex;flex-direction:column;justify-content:space-between;gap:48px;padding:clamp(110px,15vw,230px) var(--pad) clamp(40px,5vw,64px);background:var(--night) url(portada.jpg) 70% 40%/cover no-repeat}
 .hero h1{font-size:clamp(50px,8.4vw,118px);line-height:1;letter-spacing:.2em}
 .hero h1 span{display:block;font-weight:400;font-size:clamp(17px,1.7vw,24px);letter-spacing:.34em;line-height:1.4;margin-top:26px}
 .hero h1 sup{font-size:.95em;letter-spacing:0;line-height:0;vertical-align:.12em;margin-left:-.1em}
 .say{max-width:480px;display:grid;gap:24px}
 .say p{font-size:19px;line-height:1.55}
+@media(min-width:761px) and (max-width:1000px) and (orientation:portrait){.hero{background:linear-gradient(transparent 48%,rgba(11,11,13,.8) 72%,var(--night) 94%),var(--night) url(portada_celular.jpg) 50% 12%/cover no-repeat}}
 @media(max-width:760px){.hero{min-height:max(100svh,700px);background:linear-gradient(transparent 50%,rgba(11,11,13,.84) 70%,var(--night) 88%),var(--night) url(portada_celular.jpg) 50% 0/auto 94% no-repeat;padding-top:112px}.hero .btn{flex:1 1 auto}}
 </style>
 <a class="skip" href="#film" data-en="Skip to the film" data-es="Ir a la película">Skip to the film</a>
