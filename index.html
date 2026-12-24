@@ -68,6 +68,7 @@ button{font:inherit;color:inherit;cursor:pointer}
   <nav id="nav" aria-label="Main">
     <a href="#film" data-en="Film" data-es="Película">Film</a>
     <a href="#seasons" data-en="Seasons" data-es="Temporadas">Seasons</a>
+    <a href="#detours" data-en="Detours" data-es="Desvíos">Detours</a>
     <a href="#ronin" data-en="Who is Ronin" data-es="Quién es Ronin">Who is Ronin</a>
     <a href="#contact" data-en="Contact" data-es="Contacto">Contact</a>
   </nav>
@@ -118,6 +119,7 @@ button{font:inherit;color:inherit;cursor:pointer}
 .seasons h2{text-align:center;padding:0 24px}
 .seasons>p{text-align:center;color:var(--soft);padding:16px 24px clamp(40px,5vw,64px)}
 .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+.grid button:last-child{grid-column:1/-1;aspect-ratio:21/9}
 .grid button{position:relative;display:block;width:100%;padding:0;border:0;background:none;overflow:hidden;aspect-ratio:16/9;text-align:left;color:#fff}
 .grid img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:brightness(.82);transition:transform 1.2s ease,filter .4s}
 .grid button:hover img{transform:scale(1.03);filter:none}
@@ -125,7 +127,7 @@ button{font:inherit;color:inherit;cursor:pointer}
 .cap{position:absolute;inset:auto 0 0;padding:72px clamp(20px,2.6vw,36px) clamp(16px,2vw,28px);background:linear-gradient(transparent,rgba(11,11,13,.9));display:flex;justify-content:space-between;align-items:flex-end;gap:20px}
 .cap b{font-weight:400;font-size:clamp(20px,2vw,28px);line-height:1.2}
 .cap i{font-style:normal;font-size:17px;line-height:1.3;text-align:right;flex:none}
-@media(max-width:760px){.grid{grid-template-columns:minmax(0,1fr)}.cap i{font-size:16px}}
+@media(max-width:760px){.grid button:last-child{aspect-ratio:16/9}.grid{grid-template-columns:minmax(0,1fr)}.cap i{font-size:16px}}
 dialog{width:min(920px,100vw - 32px);max-height:calc(100dvh - 32px);padding:0;border:0;background:#17171a;color:var(--paper);overflow:auto}
 dialog::backdrop{background:rgba(5,5,6,.86)}
 dialog img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover}
@@ -143,10 +145,33 @@ dialog img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover}
   <p data-en="Tap a season to see where it goes." data-es="Tocá una temporada para ver adónde va.">Tap a season to see where it goes.</p>
   <div class="grid" id="grid"></div>
 </section>
+
+<style>
+.det{padding:var(--gap) 0 0}
+.det header{max-width:720px;margin:0 auto;padding:0 24px clamp(40px,5vw,64px);text-align:center;display:grid;gap:16px}
+.det header p{color:var(--soft)}
+.det article{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);background:#17171a}
+.det img{display:block;width:100%;height:100%;object-fit:cover;aspect-ratio:16/9}
+.det article div{padding:clamp(28px,4vw,64px);display:grid;align-content:center;justify-items:start;gap:16px}
+.det h3{font-size:clamp(30px,3.4vw,48px)}
+.det article p{font-size:19px}.det article p:first-child{font-size:17px;color:var(--mute)}
+.det .btn{margin-top:10px}
+@media(max-width:900px){.det article{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="det" id="detours">
+  <header><h2 data-en="Detours" data-es="Desvíos">Detours</h2>
+  <p data-en="Sometimes Ronin leaves the road for a night. Short stories you can watch without having seen anything else." data-es="A veces Ronin deja la ruta por una noche. Historias cortas que se entienden sin haber visto nada antes.">Sometimes Ronin leaves the road for a night. Short stories you can watch without having seen anything else.</p></header>
+  <article><img src="barro.jpg" width="1600" height="900" loading="lazy" alt="" id="mudimg"><div>
+    <p data-en="One minute" data-es="Un minuto" data-mud-en="One minute · from Dec 29" data-mud-es="Un minuto · desde el 29/12">One minute</p>
+    <h3 data-en="The Mud" data-es="El barro">The Mud</h3>
+    <p data-en="A dark alley, a night of rain, and a monster that wants to see him sink." data-es="Un callejón oscuro, una noche de lluvia y un monstruo que quiere verlo hundirse.">A dark alley, a night of rain, and a monster that wants to see him sink.</p>
+    <a class="btn" href="https://www.instagram.com/ronin.theway/" target="_blank" rel="noopener" data-en="Watch on Instagram" data-es="Ver en Instagram" data-mud-en="Follow on Instagram" data-mud-es="Seguilo en Instagram">Follow on Instagram</a>
+  </div></article>
+</section>
 <dialog id="card" aria-labelledby="ct">
   <img id="ci" alt="">
   <div class="info"><p id="cw"></p><h3 id="ct"></h3><p id="cd"></p>
-  <div class="row"><a class="btn" id="cb"></a><button class="plain" id="next" data-en="Next season" data-es="Próxima temporada">Next season</button><button class="plain" id="shut" data-en="Close" data-es="Cerrar">Close</button></div></div>
+  <div class="row"><a class="btn" id="cb"></a><button class="plain" id="next" data-en="Next" data-es="Siguiente">Next</button><button class="plain" id="shut" data-en="Close" data-es="Cerrar">Close</button></div></div>
 </dialog>
 
 <style>
@@ -214,18 +239,20 @@ footer .row{justify-content:center}
 {
 // The only two links to change when a new version of the film goes up.
 const FILM='https://youtu.be/9pOUU-MmLHg', CHANNEL='https://www.youtube.com/@ronin.theway';
-const PREMIERE=Date.parse('2026-12-27T15:00:00Z');
+const PREMIERE=Date.parse('2026-12-27T15:00:00Z'), MUD=Date.parse('2026-12-30T00:00:00Z');
 const $=i=>document.getElementById(i), all=s=>document.querySelectorAll(s), root=document.documentElement;
 const S=[
  {now:1,film:1,w:['Season 1 · English','Temporada 1 · en inglés'],s:['Season 1','Temporada 1'],t:['Chicago to the Arctic Ocean','De Chicago al océano Ártico'],d:["Musashi's Book of Five Rings, ridden north to Tuktoyaktuk.",'El libro de los cinco anillos de Musashi, rumbo norte hasta Tuktoyaktuk.']},
  {now:1,w:['Season 2 · Spanish, English subtitles','Temporada 2 · en español, con subtítulos en inglés'],s:['Season 2','Temporada 2'],t:['Ruta 40, Argentina','Ruta 40, Argentina'],d:['Martín Fierro along the Andes, from Cabo Vírgenes, the southern tip of Argentina, to La Quiaca, on the border with Bolivia.','El Martín Fierro a lo largo de la cordillera, desde Cabo Vírgenes, en el extremo sur de la Argentina, hasta La Quiaca, en el límite con Bolivia.']},
  {now:1,w:['Season 3 · Portuguese · Mondays from Dec 28','Temporada 3 · en portugués · los lunes desde el 28/12'],s:['From Dec 28','Desde el 28/12'],t:['Brazil: Belém to Rio','Brasil: de Belém a Río'],d:['Ronin follows the trail of the man who brought jiu jitsu to Brazil.','Ronin sigue el rastro del hombre que llevó el jiu jitsu a Brasil.']},
+ {img:'andes.jpg',s:['The origin','El origen'],w:['Between seasons 3 and 4 · coming soon','Entre las temporadas 3 y 4 · próximamente'],t:['Los Andes, 1996','Los Andes, 1996'],d:['Two friends, two old bikes and the mountains in winter. What happened there is why he travels alone.','Dos amigos, dos motos viejas y la montaña en invierno. Lo que pasó ahí explica por qué viaja solo.']},
  {w:['Season 4 · coming soon','Temporada 4 · próximamente'],t:['Spain: Mallorca to Barcelona','España: de Mallorca a Barcelona'],d:['Night roads and open mats across Spain. The last roll is the one you remember.','Rutas de noche y open mats por España. El último roll es el que te queda.']},
  {w:['Season 5 · coming soon','Temporada 5 · próximamente'],t:['Uruguay: Montevideo, 1956','Uruguay: Montevideo, 1956'],d:['He always rode alone. This time, he has to ask for help.','Siempre anduvo solo. Esta vez tiene que pedir ayuda.']},
  {w:['Season 6 · coming soon','Temporada 6 · próximamente'],t:['Mexico: Pátzcuaro','México: Pátzcuaro'],d:['Day of the Dead by the lake, and someone who needs protecting.','Día de Muertos junto al lago, y alguien que necesita protección.']},
  {w:['Season 7 · coming soon','Temporada 7 · próximamente'],t:['England: London to Dartmoor','Inglaterra: de Londres a Dartmoor'],d:['A case to solve, from the city to the fog of the moor.','Un caso por resolver, de la ciudad a la niebla del páramo.']},
  {w:['Season 8 · the final season','Temporada 8 · la temporada final'],s:['The final season','La temporada final'],t:['Japan: Hirosaki to the cave','Japón: de Hirosaki a la cueva'],d:['The end of the road is a cave with no name.','El final del camino es una cueva sin nombre.']}
 ];
+{let n=0;for(const s of S)s.img=s.img||`s${++n}.jpg`}
 const T={soon:['Coming soon','Próximamente'],watch:['Watch on YouTube','Ver en YouTube'],follow:['Subscribe on YouTube','Suscribite en YouTube'],copied:['Copied','Copiada'],failed:['Press and hold the address to copy it','Mantené apretada la dirección para copiarla'],
  days:[n=>n===1?'Premieres in 1 day':`Premieres in ${n} days`,n=>n===1?'Se estrena en 1 día':`Se estrena en ${n} días`],hours:[n=>n<=1?'Premieres in less than an hour':`Premieres in ${n} hours`,n=>n<=1?'Se estrena en menos de una hora':`Se estrena en ${n} horas`]};
 let lang='en', at=0;
@@ -234,17 +261,17 @@ const L=()=>lang==='es'?1:0;
 const link=(a,u)=>{a.href=u;a.target='_blank';a.rel='noopener'};
 function card(){
   const s=S[at],l=L(),live=Date.now()>=PREMIERE;
-  $('ci').src=`s${at+1}.jpg`; $('cw').textContent=s.w[l]; $('ct').textContent=s.t[l]; $('cd').textContent=s.d[l];
+  $('ci').src=s.img; $('cw').textContent=s.w[l]; $('ct').textContent=s.t[l]; $('cd').textContent=s.d[l];
   $('cb').textContent=(s.now?T.watch:T.follow)[l]; link($('cb'),s.film&&live?FILM:CHANNEL);
 }
 function render(){
   const l=L(), left=PREMIERE-Date.now(), live=left<=0;
   root.lang=lang;
-  for(const e of all('[data-en]')){const p=e.dataset[lang==='es'?'preEs':'preEn'];e.textContent=!live&&p?p:e.dataset[lang]}
+  for(const e of all('[data-en]')){const l2=l?'Es':'En',p=!live&&e.dataset['pre'+l2]||Date.now()<MUD&&e.dataset['mud'+l2];e.textContent=p||e.dataset[lang]}
   if(!live)$('count').textContent=left>864e5?T.days[l](Math.ceil(left/864e5)):T.hours[l](Math.ceil(left/36e5));
   for(const a of all('[data-film]'))link(a,live?FILM:CHANNEL);
   for(const a of all('[data-channel]'))link(a,CHANNEL);
-  $('grid').innerHTML=S.map((s,i)=>`<button data-i="${i}" aria-haspopup="dialog"><img src="s${i+1}.jpg" alt="" loading="lazy"><span class="cap"><b>${s.t[l]}</b><i>${(s.s||T.soon)[l]}</i></span></button>`).join('');
+  $('grid').innerHTML=S.map((s,i)=>`<button data-i="${i}" aria-haspopup="dialog"><img src="${s.img}" alt="" loading="lazy"><span class="cap"><b>${s.t[l]}</b><i>${(s.s||T.soon)[l]}</i></span></button>`).join('');
   $('lang').textContent=l?'EN':'ES'; $('lang').setAttribute('aria-label',l?'Switch to English':'Cambiar a español');
   if($('card').open)card();
 }
