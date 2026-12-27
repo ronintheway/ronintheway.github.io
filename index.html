@@ -84,7 +84,7 @@ button{font:inherit;color:inherit;cursor:pointer}
   <div class="say">
     <p data-en="A modern ronin. A motorcycle. Two paths to wisdom: the open road and the tatami. An animated series, one lesson at a time." data-es="Un ronin moderno. Una moto. Dos caminos hacia la sabiduría: la ruta abierta y el tatami. Una serie animada, una lección a la vez.">A modern ronin. A motorcycle. Two paths to wisdom: the open road and the tatami. An animated series, one lesson at a time.</p>
     <div class="row">
-      <a class="btn" data-film data-en="Watch the Season 1 film" data-es="Ver la película de la T1" data-pre-en="Film premieres Dec 27" data-pre-es="La película se estrena el 27/12">Film premieres Dec 27</a>
+      <a class="btn" data-film href="https://youtu.be/Ri07Xvx-RaM" target="_blank" rel="noopener" data-en="Watch the Season 1 film now" data-es="Ya disponible: la película de la T1">Watch the Season 1 film now</a>
       <a class="btn line" data-channel data-en="Subscribe on YouTube" data-es="Suscribite en YouTube">Subscribe on YouTube</a>
     </div>
   </div>
@@ -112,7 +112,7 @@ button{font:inherit;color:inherit;cursor:pointer}
     <dt data-en="Rings" data-es="Anillos">Rings</dt><dd data-en="Earth, water, fire, wind and the void" data-es="Tierra, agua, fuego, viento y vacío">Earth, water, fire, wind and the void</dd>
     <dt data-en="Episodes" data-es="Episodios">Episodes</dt><dd data-en="Eight" data-es="Ocho">Eight</dd>
     <dt data-en="Running time" data-es="Duración">Running time</dt><dd data-en="8 minutes, 20 seconds" data-es="8 minutos y 20 segundos">8 minutes, 20 seconds</dd>
-    <dt data-en="Premiere" data-es="Estreno">Premiere</dt><dd data-en="December 27, 2026, 9:00 AM (Chicago)" data-es="27 de diciembre de 2026, 9:00 (Chicago)">December 27, 2026, 9:00 AM (Chicago)</dd>
+    <dt data-en="Premiered" data-es="Estreno">Premiered</dt><dd data-en="December 27, 2026, 9:00 AM (Chicago)" data-es="27 de diciembre de 2026, 9:00 (Chicago)">December 27, 2026, 9:00 AM (Chicago)</dd>
   </dl>
 </section>
 
@@ -263,7 +263,7 @@ dialog img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover}
   <section>
     <p data-en="Somebody on the road or on the mat thought you'd like this. Start with the Season 1 film, then pick a road." data-es="Alguien en la ruta o en el tatami pensó que te iba a gustar. Empezá por la película de la temporada 1 y después elegí un camino.">Somebody on the road or on the mat thought you'd like this. Start with the Season 1 film, then pick a road.</p>
     <p data-en="Stickers are handed out by hand at gas stations, open mats and academies. If you have one, stick it where the road can see it." data-es="Los stickers se reparten a mano, en estaciones de servicio, open mats y academias. Si tenés uno, pegalo donde lo vea el camino.">Stickers are handed out by hand at gas stations, open mats and academies. If you have one, stick it where the road can see it.</p>
-    <a class="btn" data-film data-en="Start with the film" data-es="Empezá por la película" data-pre-en="Get ready: Dec 27 on YouTube" data-pre-es="Preparate: 27/12 en YouTube">Get ready: Dec 27 on YouTube</a>
+    <a class="btn" data-film href="https://youtu.be/Ri07Xvx-RaM" target="_blank" rel="noopener" data-en="Start with the film" data-es="Empezá por la película">Start with the film</a>
   </section>
 </div></section>
 </main>
@@ -297,7 +297,7 @@ footer .row{justify-content:center}
 {
 // The only two links to change when a new version of the film goes up.
 const FILM='https://youtu.be/Ri07Xvx-RaM', CHANNEL='https://www.youtube.com/@ronin.theway';
-const PREMIERE=Date.parse('2026-12-27T15:00:00Z'), MUD=Date.parse('2026-12-30T00:00:00Z'), DUNE=Date.parse('2027-01-01T16:00:00Z'), DUNES='https://youtube.com/shorts/zDvhH7qiAzY';
+const MUD=Date.parse('2026-12-30T00:00:00Z'), DUNE=Date.parse('2027-01-01T16:00:00Z'), DUNES='https://youtube.com/shorts/zDvhH7qiAzY';
 const $=i=>document.getElementById(i), all=s=>document.querySelectorAll(s), root=document.documentElement;
 const S=[
  {now:1,film:1,w:['Season 1 · English','Temporada 1 · en inglés'],s:['Season 1','Temporada 1'],t:['Chicago to the Arctic Ocean','De Chicago al océano Ártico'],d:["Musashi's Book of Five Rings, ridden north to Tuktoyaktuk.",'El libro de los cinco anillos de Musashi, rumbo norte hasta Tuktoyaktuk.']},
@@ -311,30 +311,28 @@ const S=[
  {w:['Season 8 · the final season','Temporada 8 · la temporada final'],s:['The final season','La temporada final'],t:['Japan: Hirosaki to the cave','Japón: de Hirosaki a la cueva'],d:['The end of the road is a cave with no name.','El final del camino es una cueva sin nombre.']}
 ];
 {let n=0;for(const s of S)s.img=s.img||`s${++n}.jpg`}
-const T={soon:['Coming soon','Próximamente'],watch:['Watch on YouTube','Ver en YouTube'],follow:['Subscribe on YouTube','Suscribite en YouTube'],copied:['Copied','Copiada'],failed:['Press and hold the address to copy it','Mantené apretada la dirección para copiarla'],
- days:[n=>n===1?'Premieres in 1 day':`Premieres in ${n} days`,n=>n===1?'Se estrena en 1 día':`Se estrena en ${n} días`],hours:[n=>n<=1?'Premieres in less than an hour':`Premieres in ${n} hours`,n=>n<=1?'Se estrena en menos de una hora':`Se estrena en ${n} horas`]};
+const T={soon:['Coming soon','Próximamente'],watch:['Watch on YouTube','Ver en YouTube'],follow:['Subscribe on YouTube','Suscribite en YouTube'],copied:['Copied','Copiada'],failed:['Press and hold the address to copy it','Mantené apretada la dirección para copiarla']};
 let lang='en', at=0;
 try{lang=localStorage.getItem('ronin_lang')||((navigator.language||'').startsWith('es')?'es':'en')}catch(e){}
 const L=()=>lang==='es'?1:0;
 const link=(a,u)=>{a.href=u;a.target='_blank';a.rel='noopener'};
 function card(){
-  const s=S[at],l=L(),live=Date.now()>=PREMIERE;
+  const s=S[at],l=L();
   $('ci').src=s.img; $('cw').textContent=s.w[l]; $('ct').textContent=s.t[l]; $('cd').textContent=s.d[l];
-  $('cb').textContent=(s.now?T.watch:T.follow)[l]; link($('cb'),s.film&&live?FILM:CHANNEL);
+  $('cb').textContent=(s.now?T.watch:T.follow)[l]; link($('cb'),s.film?FILM:CHANNEL);
 }
 function render(){
-  const l=L(), left=PREMIERE-Date.now(), live=left<=0;
+  const l=L();
   root.lang=lang;
-  for(const e of all('[data-en]')){const l2=l?'Es':'En',p=!live&&e.dataset['pre'+l2]||Date.now()<MUD&&e.dataset['mud'+l2]||Date.now()<DUNE&&e.dataset['dune'+l2];e.textContent=p||e.dataset[lang]}
-  if(!live)$('count').textContent=left>864e5?T.days[l](Math.ceil(left/864e5)):T.hours[l](Math.ceil(left/36e5));
-  for(const a of all('[data-film]'))link(a,live?FILM:CHANNEL);
+  for(const e of all('[data-en]')){const l2=l?'Es':'En',p=Date.now()<MUD&&e.dataset['mud'+l2]||Date.now()<DUNE&&e.dataset['dune'+l2];e.textContent=p||e.dataset[lang]}
+  for(const a of all('[data-film]'))link(a,FILM);
   for(const a of all('[data-channel]'))link(a,CHANNEL);
   for(const a of all('[data-dune]'))link(a,Date.now()<DUNE?CHANNEL:DUNES);
   $('grid').innerHTML=S.map((s,i)=>`<button data-i="${i}" aria-haspopup="dialog"><img src="${s.img}" alt="" loading="lazy"><span class="cap"><b>${s.t[l]}</b><i>${(s.s||T.soon)[l]}</i></span></button>`).join('');
   $('lang').textContent=l?'EN':'ES'; $('lang').setAttribute('aria-label',l?'Switch to English':'Cambiar a español');
   if($('card').open)card();
 }
-render(); setInterval(()=>{if(!$('card').open&&Date.now()<PREMIERE+6e4&&PREMIERE-Date.now()<36e5)render()},6e4);
+render();
 $('lang').onclick=()=>{lang=L()?'en':'es';try{localStorage.setItem('ronin_lang',lang)}catch(e){}render()};
 $('grid').onclick=e=>{const b=e.target.closest('button');if(!b)return;at=+b.dataset.i;card();$('card').showModal()};
 $('next').onclick=()=>{at=(at+1)%S.length;card();$('card').scrollTop=0};
