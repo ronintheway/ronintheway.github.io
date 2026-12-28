@@ -128,15 +128,18 @@ button{font:inherit;color:inherit;cursor:pointer}
 .trio span{position:absolute;inset:auto 0 0;padding:120px clamp(20px,2.4vw,36px) clamp(22px,2.4vw,36px);background:linear-gradient(transparent,rgba(11,11,13,.86) 46%,rgba(11,11,13,.95));display:grid;gap:8px}
 .trio b{font-weight:400;font-size:clamp(24px,2.4vw,36px);line-height:1.15}
 .trio i{font-style:normal;font-size:17px;line-height:1.45}
-@media(max-width:760px){.trio{grid-template-columns:minmax(0,1fr)}.trio a,.trio figure{aspect-ratio:1/1}.trio span{padding-top:90px}}
+.trio.cuatro{grid-template-columns:repeat(4,minmax(0,1fr))}
+@media(max-width:1100px){.trio.cuatro{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:760px){.trio,.trio.cuatro{grid-template-columns:minmax(0,1fr)}.trio a,.trio figure{aspect-ratio:1/1}.trio span{padding-top:90px}}
 </style>
 <section class="ways" id="ways">
-  <header><h2 data-en="One rider, three ways to tell it" data-es="Un motociclista, tres formas de contarlo">One rider, three ways to tell it</h2>
-  <p data-en="One person imagines all three. AI helps bring them to life, a little or a lot." data-es="Una sola persona imagina las tres. La IA ayuda a darles vida, un poco o mucho.">One person imagines all three. AI helps bring them to life, a little or a lot.</p></header>
-  <div class="trio">
-    <a href="#seasons"><img src="s4.jpg" alt="" loading="lazy"><span><b>Ronin Classic</b><i data-en="Made to measure. Every author, artist, color and motorcycle is chosen by its creator." data-es="Hecho a medida. Cada autor, cada artista, cada color y cada moto los elige su creador.">Made to measure. Every author, artist, color and motorcycle is chosen by its creator.</i></span></a>
-    <a href="#stories"><img src="cuentos.jpg" alt="" loading="lazy" style="object-position:50% 40%"><span><b data-en="Ronin Stories" data-es="Ronin Cuentos">Ronin Stories</b><i data-en="Old tales of monks and warriors. Drawn with a lot of help from AI. Soon, in his creator's own voice." data-es="Cuentos antiguos de monjes y guerreros. Dibujados con mucha ayuda de la IA. Muy pronto, con la voz de su creador.">Old tales of monks and warriors. Drawn with a lot of help from AI. Soon, in his creator's own voice.</i></span></a>
-    <a href="#three"><img src="tres_desierto.jpg" alt="" loading="lazy" style="object-position:50% 20%"><span><b>Ronin 3D</b><i data-en="The same rider, with weight, dust and light. Short pieces generated with AI and directed shot by shot." data-es="El mismo motociclista, con peso, polvo y luz. Piezas cortas generadas con IA y dirigidas toma por toma.">The same rider, with weight, dust and light. Short pieces generated with AI and directed shot by shot.</i></span></a>
+  <header><h2 data-en="One rider, four ways to tell it" data-es="Un motociclista, cuatro formas de contarlo">One rider, four ways to tell it</h2>
+  <p data-en="One person imagines all four. AI helps bring them to life, a little or a lot." data-es="Una sola persona imagina las cuatro. La IA ayuda a darles vida, un poco o mucho.">One person imagines all four. AI helps bring them to life, a little or a lot.</p></header>
+  <div class="trio cuatro">
+    <a href="#seasons"><img src="poster_classic.jpg" alt="" loading="lazy" style="object-position:50% 0"><span><b>Ronin Classic</b><i data-en="Made to measure. Every author, artist, color and motorcycle is chosen by its creator." data-es="Hecho a medida. Cada autor, cada artista, cada color y cada moto los elige su creador.">Made to measure. Every author, artist, color and motorcycle is chosen by its creator.</i></span></a>
+    <a href="#stories"><img src="poster_cuentos.jpg" alt="" loading="lazy" style="object-position:50% 0"><span><b data-en="Ronin Stories" data-es="Ronin Cuentos">Ronin Stories</b><i data-en="Old tales of monks and warriors. Drawn with a lot of help from AI. Soon, in his creator's own voice." data-es="Cuentos antiguos de monjes y guerreros. Dibujados con mucha ayuda de la IA. Muy pronto, con la voz de su creador.">Old tales of monks and warriors. Drawn with a lot of help from AI. Soon, in his creator's own voice.</i></span></a>
+    <a href="#three"><img src="poster_tres_d.jpg" alt="" loading="lazy" style="object-position:50% 0"><span><b>Ronin 3D</b><i data-en="The same rider, with weight, dust and light. Short pieces generated with AI and directed shot by shot." data-es="El mismo motociclista, con peso, polvo y luz. Piezas cortas generadas con IA y dirigidas toma por toma.">The same rider, with weight, dust and light. Short pieces generated with AI and directed shot by shot.</i></span></a>
+    <figure><img src="poster_blanco.jpg" alt="" loading="lazy" style="object-position:50% 0"><span><b data-en="White Ronin" data-es="Ronin blanco">White Ronin</b><i data-en="Same road, different suit. One-minute stories, made with code." data-es="Mismo camino, otro traje. Historias de un minuto, hechas con código.">Same road, different suit. One-minute stories, made with code.</i></span></figure>
   </div>
 </section>
 
@@ -187,7 +190,7 @@ dialog img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover}
 <section class="det" id="detours">
   <header><h2 data-en="Detours" data-es="Desvíos">Detours</h2>
   <p data-en="Sometimes Ronin leaves the road for a night. Short stories you can watch without having seen anything else." data-es="A veces Ronin deja la ruta por una noche. Historias cortas que se entienden sin haber visto nada antes.">Sometimes Ronin leaves the road for a night. Short stories you can watch without having seen anything else.</p></header>
-  <article><img src="barro.jpg" width="1600" height="900" loading="lazy" alt="" id="mudimg"><div>
+  <article><img src="poster_desvios.jpg" width="1600" height="900" loading="lazy" alt="" id="mudimg"><div>
     <p data-en="One minute" data-es="Un minuto" data-mud-en="One minute · from Dec 29" data-mud-es="Un minuto · desde el 29/12">One minute</p>
     <h3 data-en="The Mud" data-es="El barro">The Mud</h3>
     <p data-en="A dark alley, a night of rain, and a monster that wants to see him sink." data-es="Un callejón oscuro, una noche de lluvia y un monstruo que quiere verlo hundirse.">A dark alley, a night of rain, and a monster that wants to see him sink.</p>
