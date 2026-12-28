@@ -59,19 +59,18 @@ button{font:inherit;color:inherit;cursor:pointer}
 .hero h1 span{display:block;font-weight:400;font-size:clamp(17px,1.7vw,24px);letter-spacing:.34em;line-height:1.4;margin-top:26px}
 .hero h1 sup{font-size:.95em;letter-spacing:0;line-height:0;vertical-align:.12em;margin-left:-.1em}
 .say{max-width:480px;display:grid;gap:24px}
-.say p{font-size:19px;line-height:1.55}
+.say p{font-size:19px;line-height:1.55}.say .hola{font-size:17px;font-weight:500;border-left:3px solid var(--red);padding-left:14px}
 @media(min-width:761px) and (max-width:1000px) and (orientation:portrait){.hero{background:linear-gradient(transparent 48%,rgba(11,11,13,.8) 72%,var(--night) 94%),var(--night) url(portada_celular.jpg) 50% 12%/cover no-repeat}}
-@media(max-width:760px){.hero{min-height:max(100svh,700px);background:linear-gradient(transparent 50%,rgba(11,11,13,.84) 70%,var(--night) 88%),var(--night) url(portada_celular.jpg) 50% 0/auto 94% no-repeat;padding-top:112px}.hero .btn{flex:1 1 auto}}
+@media(max-width:760px){.hero{min-height:max(100svh,700px);background:linear-gradient(transparent 38%,rgba(11,11,13,.72) 58%,var(--night) 86%),var(--night) url(portada_celular.jpg) 50% 0/auto 94% no-repeat;padding-top:112px}.hero .btn{flex:1 1 auto}}
 </style>
 <a class="skip" href="#film" data-en="Skip to the film" data-es="Ir a la película">Skip to the film</a>
 <header class="top" id="top">
   <a class="mark" href="#home">RONIN</a>
   <nav id="nav" aria-label="Main">
     <a href="#film" data-en="Film" data-es="Película">Film</a>
-    <a href="#seasons" data-en="Classic" data-es="Classic">Classic</a>
-    <a href="#stories" data-en="Stories" data-es="Cuentos">Stories</a>
-    <a href="#three" data-en="3D" data-es="3D">3D</a>
+    <a href="#watch" data-en="Watch now" data-es="Para ver ya">Watch now</a>
     <a href="#ronin" data-en="Who is Ronin" data-es="Quién es Ronin">Who is Ronin</a>
+    <a href="#next" data-en="Coming next" data-es="Lo que viene">Coming next</a>
     <a href="#contact" data-en="Contact" data-es="Contacto">Contact</a>
   </nav>
   <button id="lang" aria-label="Cambiar a español">ES</button>
@@ -82,9 +81,10 @@ button{font:inherit;color:inherit;cursor:pointer}
 <section class="hero" id="home">
   <h1>RONIN<span>THE WAY<sup>™</sup></span></h1>
   <div class="say">
+    <p class="hola" data-en="Found a sticker? You are in the right place. Start with the film." data-es="¿Encontraste un sticker? Llegaste al lugar justo. Empezá por la película.">Found a sticker? You are in the right place. Start with the film.</p>
     <p data-en="A modern ronin. A motorcycle. Two paths to wisdom: the open road and the tatami. An animated series, one lesson at a time." data-es="Un ronin moderno. Una moto. Dos caminos hacia la sabiduría: la ruta abierta y el tatami. Una serie animada, una lección a la vez.">A modern ronin. A motorcycle. Two paths to wisdom: the open road and the tatami. An animated series, one lesson at a time.</p>
     <div class="row">
-      <a class="btn" data-film href="https://youtu.be/Ri07Xvx-RaM" target="_blank" rel="noopener" data-en="Watch the Season 1 film now" data-es="Ya disponible: la película de la T1">Watch the Season 1 film now</a>
+      <a class="btn" data-film href="https://youtu.be/Ri07Xvx-RaM" target="_blank" rel="noopener" data-en="Watch the Season 1 film now" data-es="Ver la película de la temporada 1">Watch the Season 1 film now</a>
       <a class="btn line" data-channel data-en="Subscribe on YouTube" data-es="Suscribite en YouTube">Subscribe on YouTube</a>
     </div>
   </div>
@@ -117,46 +117,19 @@ button{font:inherit;color:inherit;cursor:pointer}
 </section>
 
 <style>
-.ways{padding-top:var(--gap)}
-.ways header,.tales header{max-width:760px;margin:0 auto;padding:0 24px clamp(40px,5vw,64px);text-align:center;display:grid;gap:16px}
-.ways header p,.tales header p{color:var(--soft)}
-.trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
-.trio a,.trio figure{position:relative;display:block;margin:0;aspect-ratio:3/4;overflow:hidden;text-decoration:none;color:#fff}
-.trio img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.2s ease}
-.trio a:hover img{transform:scale(1.03)}
-.trio a:focus-visible{outline-offset:-6px;z-index:1}
-.trio span{position:absolute;inset:auto 0 0;padding:120px clamp(20px,2.4vw,36px) clamp(22px,2.4vw,36px);background:linear-gradient(transparent,rgba(11,11,13,.86) 46%,rgba(11,11,13,.95));display:grid;gap:8px}
-.trio b{font-weight:400;font-size:clamp(24px,2.4vw,36px);line-height:1.15}
-.trio i{font-style:normal;font-size:17px;line-height:1.45}
-.trio.cuatro{grid-template-columns:repeat(4,minmax(0,1fr))}
-@media(max-width:1100px){.trio.cuatro{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:760px){.trio,.trio.cuatro{grid-template-columns:minmax(0,1fr)}.trio a,.trio figure{aspect-ratio:1/1}.trio span{padding-top:90px}}
-</style>
-<section class="ways" id="ways">
-  <header><h2 data-en="One rider, four ways to tell it" data-es="Un motociclista, cuatro formas de contarlo">One rider, four ways to tell it</h2>
-  <p data-en="One person imagines all four. AI helps bring them to life, a little or a lot." data-es="Una sola persona imagina las cuatro. La IA ayuda a darles vida, un poco o mucho.">One person imagines all four. AI helps bring them to life, a little or a lot.</p></header>
-  <div class="trio cuatro">
-    <a href="#seasons"><img src="poster_classic.jpg" alt="" loading="lazy" style="object-position:50% 0"><span><b>Ronin Classic</b><i data-en="Made to measure. Every author, artist, color and motorcycle is chosen by its creator." data-es="Hecho a medida. Cada autor, cada artista, cada color y cada moto los elige su creador.">Made to measure. Every author, artist, color and motorcycle is chosen by its creator.</i></span></a>
-    <a href="#stories"><img src="poster_cuentos.jpg" alt="" loading="lazy" style="object-position:50% 0"><span><b data-en="Ronin Stories" data-es="Ronin Cuentos">Ronin Stories</b><i data-en="Old tales of monks and warriors. Drawn with a lot of help from AI. Soon, in his creator's own voice." data-es="Cuentos antiguos de monjes y guerreros. Dibujados con mucha ayuda de la IA. Muy pronto, con la voz de su creador.">Old tales of monks and warriors. Drawn with a lot of help from AI. Soon, in his creator's own voice.</i></span></a>
-    <a href="#three"><img src="poster_tres_d.jpg" alt="" loading="lazy" style="object-position:50% 0"><span><b>Ronin 3D</b><i data-en="The same rider, with weight, dust and light. Short pieces generated with AI and directed shot by shot." data-es="El mismo motociclista, con peso, polvo y luz. Piezas cortas generadas con IA y dirigidas toma por toma.">The same rider, with weight, dust and light. Short pieces generated with AI and directed shot by shot.</i></span></a>
-    <figure><img src="poster_blanco.jpg" alt="" loading="lazy" style="object-position:50% 0"><span><b data-en="White Ronin" data-es="Ronin blanco">White Ronin</b><i data-en="Same road, different suit. One-minute stories, made with code." data-es="Mismo camino, otro traje. Historias de un minuto, hechas con código.">Same road, different suit. One-minute stories, made with code.</i></span></figure>
-  </div>
-</section>
-
-<style>
 .seasons{padding-top:var(--gap)}
 .seasons h2{text-align:center;padding:0 24px}
 .seasons>p{text-align:center;color:var(--soft);padding:16px 24px clamp(40px,5vw,64px)}
 .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
-.grid button:last-child{grid-column:1/-1;aspect-ratio:21/9}
-.grid button{position:relative;display:block;width:100%;padding:0;border:0;background:none;overflow:hidden;aspect-ratio:16/9;text-align:left;color:#fff}
+.now .wide{grid-column:1/-1;aspect-ratio:21/9}[hidden]{display:none!important}
+.grid button,.grid a{text-decoration:none;position:relative;display:block;width:100%;padding:0;border:0;background:none;overflow:hidden;aspect-ratio:16/9;text-align:left;color:#fff}
 .grid img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:brightness(.82);transition:transform 1.2s ease,filter .4s}
-.grid button:hover img{transform:scale(1.03);filter:none}
-.grid button:focus-visible{outline-offset:-6px;z-index:1}
+.grid button:hover img,.grid a:hover img{transform:scale(1.03);filter:none}
+.grid button:focus-visible,.grid a:focus-visible{outline-offset:-6px;z-index:1}
 .cap{position:absolute;inset:auto 0 0;padding:72px clamp(20px,2.6vw,36px) clamp(16px,2vw,28px);background:linear-gradient(transparent,rgba(11,11,13,.9));display:flex;justify-content:space-between;align-items:flex-end;gap:20px}
 .cap b{font-weight:400;font-size:clamp(20px,2vw,28px);line-height:1.2}
 .cap i{font-style:normal;font-size:17px;line-height:1.3;text-align:right;flex:none}
-@media(max-width:760px){.grid button:last-child{aspect-ratio:16/9}.grid{grid-template-columns:minmax(0,1fr)}.cap i{font-size:16px}}
+@media(max-width:760px){.now .wide{aspect-ratio:16/9}.now .cap{display:block}.now .cap i{display:block;text-align:left}.grid{grid-template-columns:minmax(0,1fr)}.cap i{font-size:16px}}
 dialog{width:min(920px,100vw - 32px);max-height:calc(100dvh - 32px);padding:0;border:0;background:#17171a;color:var(--paper);overflow:auto}
 dialog::backdrop{background:rgba(5,5,6,.86)}
 dialog img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover}
@@ -169,14 +142,15 @@ dialog img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover}
 #shut{margin-left:auto}
 @media(max-width:560px){#shut{margin-left:0}.info .btn{flex:1 0 100%}}
 </style>
-<section class="seasons" id="seasons">
-  <h2 data-en="Ronin Classic: eight seasons, one road" data-es="Ronin Classic: ocho temporadas, un camino">Ronin Classic: eight seasons, one road</h2>
-  <p data-en="Tap a season to see where it goes." data-es="Tocá una temporada para ver adónde va.">Tap a season to see where it goes.</p>
-  <div class="grid" id="grid"></div>
+<section class="seasons" id="watch">
+  <h2 data-en="Watch now" data-es="Para ver ya">Watch now</h2>
+  <p data-en="New episodes every week. Each one lasts about a minute." data-es="Episodios nuevos todas las semanas. Cada uno dura más o menos un minuto.">New episodes every week. Each one lasts about a minute.</p>
+  <div class="grid now" id="now"></div>
 </section>
 
 <style>
-.det{padding:var(--gap) 0 0}
+.det{padding:14px 14px 0}
+@media(max-width:760px){.det{padding:12px 12px 0}}
 .det header{max-width:720px;margin:0 auto;padding:0 24px clamp(40px,5vw,64px);text-align:center;display:grid;gap:16px}
 .det header p{color:var(--soft)}
 .det article{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);background:#17171a}
@@ -188,55 +162,15 @@ dialog img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover}
 @media(max-width:900px){.det article{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="det" id="detours">
-  <header><h2 data-en="Detours" data-es="Desvíos">Detours</h2>
-  <p data-en="Sometimes Ronin leaves the road for a night. Short stories you can watch without having seen anything else." data-es="A veces Ronin deja la ruta por una noche. Historias cortas que se entienden sin haber visto nada antes.">Sometimes Ronin leaves the road for a night. Short stories you can watch without having seen anything else.</p></header>
   <article><img src="poster_desvios.jpg" width="1600" height="900" loading="lazy" alt="" id="mudimg"><div>
-    <p data-en="One minute" data-es="Un minuto" data-mud-en="One minute · from Dec 29" data-mud-es="Un minuto · desde el 29/12">One minute</p>
+    <p data-en="A short story on its own · one minute" data-es="Una historia corta aparte · un minuto" data-mud-en="A short story on its own · December 29, 9:00 AM (Chicago)" data-mud-es="Una historia corta aparte · 29 de diciembre, 9:00 (Chicago)">A short story on its own · one minute</p>
     <h3 data-en="The Mud" data-es="El barro">The Mud</h3>
     <p data-en="A dark alley, a night of rain, and a monster that wants to see him sink." data-es="Un callejón oscuro, una noche de lluvia y un monstruo que quiere verlo hundirse.">A dark alley, a night of rain, and a monster that wants to see him sink.</p>
     <a class="btn" href="https://www.instagram.com/ronin.theway/" target="_blank" rel="noopener" data-en="Watch on Instagram" data-es="Ver en Instagram" data-mud-en="Follow on Instagram" data-mud-es="Seguilo en Instagram">Follow on Instagram</a>
   </div></article>
 </section>
-<dialog id="card" aria-labelledby="ct">
-  <img id="ci" alt="">
-  <div class="info"><p id="cw"></p><h3 id="ct"></h3><p id="cd"></p>
-  <div class="row"><a class="btn" id="cb"></a><button class="plain" id="next" data-en="Next" data-es="Siguiente">Next</button><button class="plain" id="shut" data-en="Close" data-es="Cerrar">Close</button></div></div>
-</dialog>
-
 <style>
-.tales{padding-top:var(--gap)}
-.book{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);background:#17171a}
-.book img{display:block;width:100%;height:100%;object-fit:cover;min-height:100%}
-.book ol{list-style:none;margin:0;padding:clamp(28px,4vw,64px);display:grid;align-content:center;gap:clamp(20px,2.2vw,30px)}
-.book h3{font-size:clamp(24px,2.3vw,34px)}.book li p{color:var(--soft);margin-top:4px}
-.after{display:flex;justify-content:center;padding:clamp(32px,4vw,56px) 24px 0}
-@media(max-width:760px){.book{grid-template-columns:minmax(0,1fr)}.book img{aspect-ratio:1/1;min-height:0;object-position:50% 40%}}
-</style>
-<section class="tales" id="stories">
-  <header><h2 data-en="Ronin Stories" data-es="Ronin Cuentos">Ronin Stories</h2>
-  <p data-en="Six old tales, one minute each. Every one leaves you something to do tomorrow. Coming soon." data-es="Seis cuentos antiguos, de un minuto cada uno. Todos te dejan algo para hacer mañana. Próximamente.">Six old tales, one minute each. Every one leaves you something to do tomorrow. Coming soon.</p></header>
-  <div class="book"><img src="cuentos.jpg" width="900" height="1200" alt="" loading="lazy"><ol>
-      <li><h3 data-en="The River" data-es="El río">The River</h3><p data-en="He carried her across. The other monk is still carrying her." data-es="Él la cruzó en brazos. El otro monje todavía la lleva.">He carried her across. The other monk is still carrying her.</p></li>
-      <li><h3 data-en="The Full Cup" data-es="La taza llena">The Full Cup</h3><p data-en="A teacher keeps pouring. The cup was full an hour ago." data-es="Un maestro sigue sirviendo. La taza estaba llena hace una hora.">A teacher keeps pouring. The cup was full an hour ago.</p></li>
-      <li><h3 data-en="The Tea Master's Duel" data-es="El duelo del maestro del té">The Tea Master's Duel</h3><p data-en="A man who has never fought will duel at dawn." data-es="Un hombre que nunca peleó tiene un duelo al amanecer.">A man who has never fought will duel at dawn.</p></li>
-      <li><h3 data-en="The Lost Horse" data-es="El caballo perdido">The Lost Horse</h3><p data-en="Good luck or bad luck? Who knows." data-es="¿Buena suerte o mala suerte? Quién sabe.">Good luck or bad luck? Who knows.</p></li>
-      <li><h3 data-en="The Sixth Statue" data-es="La sexta estatua">The Sixth Statue</h3><p data-en="Six statues in the snow. Five straw hats." data-es="Seis estatuas en la nieve. Cinco sombreros de paja.">Six statues in the snow. Five straw hats.</p></li>
-      <li><h3 data-en="The Bridge" data-es="El puente">The Bridge</h3><p data-en="A giant has taken 999 swords. He wants one more." data-es="Un gigante ya ganó 999 espadas. Quiere una más.">A giant has taken 999 swords. He wants one more.</p></li>
-  </ol></div>
-</section>
-<section class="tales" id="three">
-  <header><h2>Ronin 3D</h2>
-  <p data-en="No words. A road, a motorcycle and an invitation." data-es="Sin palabras. Un camino, una moto y una invitación.">No words. A road, a motorcycle and an invitation.</p></header>
-  <div class="trio">
-    <a data-dune><img src="tres_desierto.jpg" alt="" loading="lazy" style="object-position:50% 20%"><span><b data-en="The dunes" data-es="Las dunas">The dunes</b><i data-en="Watch on YouTube" data-es="Ver en YouTube" data-dune-en="January 1 on YouTube" data-dune-es="1 de enero en YouTube">January 1 on YouTube</i></span></a>
-    <figure><img src="tres_nieve.jpg" alt="" loading="lazy" style="object-position:50% 20%"><span><b data-en="Mud and snow" data-es="Barro y nieve">Mud and snow</b><i data-en="Coming soon" data-es="Próximamente">Coming soon</i></span></figure>
-    <figure><img src="tres_dojo.jpg" alt="" loading="lazy"><span><b data-en="The dojo" data-es="El dojo">The dojo</b><i data-en="Coming soon" data-es="Próximamente">Coming soon</i></span></figure>
-  </div>
-  <div class="after"><a class="btn line" data-channel data-en="Subscribe on YouTube" data-es="Suscribite en YouTube">Subscribe on YouTube</a></div>
-</section>
-
-<style>
-.who{padding:var(--gap) 24px;text-align:center;display:grid;justify-items:center;gap:22px}
+.who{padding:var(--gap) 24px 0;text-align:center;display:grid;justify-items:center;gap:22px}
 .who>p{font-size:20px;max-width:640px}
 .code{list-style:none;margin:clamp(36px,5vw,64px) 0 0;padding:0;display:grid;gap:clamp(20px,2.4vw,32px)}
 .code li{font-weight:300;font-size:clamp(22px,2.5vw,34px);line-height:1.3;text-wrap:balance}
@@ -254,6 +188,95 @@ dialog img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover}
 </section>
 
 <style>
+.ways{padding-top:var(--gap)}
+.ways header,.tales header{max-width:760px;margin:0 auto;padding:0 24px clamp(40px,5vw,64px);text-align:center;display:grid;gap:16px}
+.ways header p,.tales header p{color:var(--soft)}
+.trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+.trio a,.trio figure{position:relative;display:block;margin:0;aspect-ratio:3/4;overflow:hidden;text-decoration:none;color:#fff}
+.trio img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.2s ease}
+.trio a:hover img{transform:scale(1.03)}
+.trio a:focus-visible{outline-offset:-6px;z-index:1}
+.trio span{position:absolute;inset:auto 0 0;padding:120px clamp(20px,2.4vw,36px) clamp(22px,2.4vw,36px);background:linear-gradient(transparent,rgba(11,11,13,.86) 46%,rgba(11,11,13,.95));display:grid;gap:8px}
+.trio b{font-weight:400;font-size:clamp(24px,2.4vw,36px);line-height:1.15}
+.trio i{font-style:normal;font-size:17px;line-height:1.45}
+.trio.cuatro{grid-template-columns:repeat(4,minmax(0,1fr))}
+@media(max-width:1100px){.trio.cuatro{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:760px){.trio,.trio.cuatro{grid-template-columns:minmax(0,1fr)}.trio a,.trio figure{aspect-ratio:1/1}.trio span{padding-top:90px}}
+.trio em{font-style:normal;font-weight:500;font-size:16px}
+@media(max-width:760px){.trio.cuatro{grid-template-columns:repeat(2,minmax(0,1fr))}.trio.cuatro a,.trio.cuatro figure{aspect-ratio:auto;min-height:330px}.trio.cuatro span{padding:70px 14px 16px}.trio.cuatro b{font-size:22px}.trio.cuatro i,.trio.cuatro em{font-size:15px}}
+</style>
+<section class="ways" id="ways">
+  <header><h2 data-en="One rider, four ways to tell it" data-es="Un motociclista, cuatro formas de contarlo">One rider, four ways to tell it</h2></header>
+  <div class="trio cuatro">
+    <a href="#watch"><img src="poster_classic.jpg" alt="" loading="lazy" style="object-position:50% 0"><span><b>Ronin Classic</b><i data-en="Eight seasons across the world, one country at a time." data-es="Ocho temporadas por el mundo, un país por vez.">Eight seasons across the world, one country at a time.</i><em data-en="Two seasons to watch now" data-es="Dos temporadas para ver ya">Two seasons to watch now</em></span></a>
+    <a href="#stories"><img src="poster_cuentos.jpg" alt="" loading="lazy" style="object-position:50% 0"><span><b data-en="Ronin Stories" data-es="Ronin Cuentos">Ronin Stories</b><i data-en="Old tales of monks and warriors, one minute each." data-es="Cuentos antiguos de monjes y guerreros, de un minuto cada uno.">Old tales of monks and warriors, one minute each.</i><em data-en="Coming soon" data-es="Próximamente">Coming soon</em></span></a>
+    <a href="#three"><img src="poster_tres_d.jpg" alt="" loading="lazy" style="object-position:50% 0"><span><b>Ronin 3D</b><i data-en="The same rider, with weight, dust and light. No words." data-es="El mismo motociclista, con peso, polvo y luz. Sin palabras.">The same rider, with weight, dust and light. No words.</i><em data-en="One to watch now" data-es="Una para ver ya" data-dune-en="From January 1" data-dune-es="Desde el 1 de enero">Coming soon</em></span></a>
+    <figure><img src="poster_blanco.jpg" alt="" loading="lazy" style="object-position:50% 0"><span><b data-en="White Ronin" data-es="Ronin blanco">White Ronin</b><i data-en="One minute stories in black, white and red." data-es="Historias de un minuto en negro, blanco y rojo.">One minute stories in black, white and red.</i><em data-en="Coming soon" data-es="Próximamente">Coming soon</em></span></figure>
+  </div>
+</section>
+
+<style>
+.tales{padding-top:var(--gap)}
+.book{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);background:#17171a}
+.book img{display:block;width:100%;height:100%;object-fit:cover;min-height:100%}
+.book ol{list-style:none;margin:0;padding:clamp(28px,4vw,64px);display:grid;align-content:center;gap:clamp(20px,2.2vw,30px)}
+.book h3{font-size:clamp(24px,2.3vw,34px)}.book li p{color:var(--soft);margin-top:4px}
+.after{display:flex;justify-content:center;padding:clamp(32px,4vw,56px) 24px 0}
+@media(max-width:760px){.book{grid-template-columns:minmax(0,1fr)}.book img{aspect-ratio:1/1;min-height:0;object-position:50% 40%}}
+</style>
+<style>
+.next{padding-top:var(--gap)}
+.next h3{padding:clamp(44px,5vw,72px) 24px 20px;text-align:center;font-size:clamp(25px,2.6vw,38px)}
+.next .grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+.next .grid button:last-child{grid-column:auto;aspect-ratio:16/9}
+.next .trio a,.next .trio figure{aspect-ratio:4/3}
+.cuentos{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);margin:0 14px;background:#17171a}
+.cuentos img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 40%;aspect-ratio:4/3}
+.cuentos ul{list-style:none;margin:0;padding:clamp(22px,3vw,44px);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 32px;align-content:center}
+.cuentos b{display:block;font-weight:400;font-size:22px;line-height:1.25}.cuentos p{color:var(--soft);font-size:17px;line-height:1.45}
+@media(max-width:760px){.next .grid,.next .trio{grid-template-columns:repeat(2,minmax(0,1fr))}.next .cap{display:block;padding:40px 12px 10px}.next .cap b,.next .trio b{display:block;font-size:17px}.next .cap i,.next .trio i{display:block;text-align:left;font-size:15px}.next .trio span{padding:40px 12px 12px;gap:2px}.next .trio a:first-child{grid-column:1/-1;aspect-ratio:16/9}
+.cuentos{grid-template-columns:minmax(0,1fr);margin:0 12px}.cuentos img{aspect-ratio:16/9}.cuentos ul{grid-template-columns:minmax(0,1fr);gap:14px}.cuentos p{display:none}}
+@media(max-width:400px){.next .grid button{aspect-ratio:4/3}.next .grid button:last-child{aspect-ratio:4/3}}
+</style>
+<section class="tales next" id="next">
+  <header style="padding-bottom:0"><h2 data-en="Coming next" data-es="Lo que viene">Coming next</h2><p data-en="Not out yet. Subscribe and YouTube will tell you." data-es="Todavía no salió. Suscribite y YouTube te avisa.">Not out yet. Subscribe and YouTube will tell you.</p></header>
+  <h3 id="seasons" data-en="Ronin Classic: the roads ahead" data-es="Ronin Classic: los caminos que faltan">Ronin Classic: the roads ahead</h3>
+  <div class="grid" id="grid"></div>
+  <h3 id="stories" data-en="Ronin Stories: six old tales" data-es="Ronin Cuentos: seis cuentos antiguos">Ronin Stories: six old tales</h3>
+  <div class="cuentos"><img src="cuentos.jpg" width="900" height="1200" alt="" loading="lazy"><ul>
+    <li><b data-en="The River" data-es="El río">The River</b><p data-en="He carried her across. The other monk is still carrying her." data-es="Él la cruzó en brazos. El otro monje todavía la lleva.">He carried her across. The other monk is still carrying her.</p></li>
+    <li><b data-en="The Full Cup" data-es="La taza llena">The Full Cup</b><p data-en="A teacher keeps pouring. The cup was full an hour ago." data-es="Un maestro sigue sirviendo. La taza estaba llena hace una hora.">A teacher keeps pouring. The cup was full an hour ago.</p></li>
+    <li><b data-en="The Tea Master's Duel" data-es="El duelo del maestro del té">The Tea Master's Duel</b><p data-en="A man who has never fought will duel at dawn." data-es="Un hombre que nunca peleó tiene un duelo al amanecer.">A man who has never fought will duel at dawn.</p></li>
+    <li><b data-en="The Lost Horse" data-es="El caballo perdido">The Lost Horse</b><p data-en="Good luck or bad luck? Who knows." data-es="¿Buena suerte o mala suerte? Quién sabe.">Good luck or bad luck? Who knows.</p></li>
+    <li><b data-en="The Sixth Statue" data-es="La sexta estatua">The Sixth Statue</b><p data-en="Six statues in the snow. Five straw hats." data-es="Seis estatuas en la nieve. Cinco sombreros de paja.">Six statues in the snow. Five straw hats.</p></li>
+    <li><b data-en="The Bridge" data-es="El puente">The Bridge</b><p data-en="A giant has taken 999 swords. He wants one more." data-es="Un gigante ya ganó 999 espadas. Quiere una más.">A giant has taken 999 swords. He wants one more.</p></li>
+  </ul></div>
+  <h3 id="three" data-en="Ronin 3D: no words" data-es="Ronin 3D: sin palabras">Ronin 3D: no words</h3>
+  <div class="trio">
+    <a data-dune><img src="tres_desierto.jpg" alt="" loading="lazy" style="object-position:50% 20%"><span><b data-en="The dunes" data-es="Las dunas">The dunes</b><i data-en="Watch on YouTube" data-es="Ver en YouTube" data-dune-en="January 1 on YouTube" data-dune-es="1 de enero en YouTube">January 1 on YouTube</i></span></a>
+    <figure><img src="tres_nieve.jpg" alt="" loading="lazy" style="object-position:50% 20%"><span><b data-en="Mud and snow" data-es="Barro y nieve">Mud and snow</b><i data-en="Coming soon" data-es="Próximamente">Coming soon</i></span></figure>
+    <figure><img src="tres_dojo.jpg" alt="" loading="lazy"><span><b data-en="The dojo" data-es="El dojo">The dojo</b><i data-en="Coming soon" data-es="Próximamente">Coming soon</i></span></figure>
+  </div>
+  <div class="after"><a class="btn line" data-channel data-en="Subscribe on YouTube" data-es="Suscribite en YouTube">Subscribe on YouTube</a></div>
+</section>
+
+<style>
+.made{padding:var(--gap) 24px;text-align:center;display:grid;justify-items:center;gap:18px}
+.made p{max-width:640px;color:var(--soft)}
+</style>
+<section class="made" id="made">
+  <h2 data-en="How it is made" data-es="Cómo se hace">How it is made</h2>
+  <p data-en="One person imagines every Ronin. AI helps bring them to life, a little or a lot." data-es="Una sola persona imagina todos los Ronin. La IA ayuda a darles vida, un poco o mucho.">One person imagines every Ronin. AI helps bring them to life, a little or a lot.</p>
+  <p data-en="In Classic, every author, artist, color and motorcycle is chosen by its creator. The Stories are drawn with a lot of help from AI. The 3D pieces are generated with AI and directed shot by shot. White Ronin is made with code." data-es="En Classic, cada autor, cada artista, cada color y cada moto los elige su creador. Los Cuentos se dibujan con mucha ayuda de la IA. Las piezas 3D se generan con IA y se dirigen toma por toma. Ronin blanco se hace con código.">In Classic, every author, artist, color and motorcycle is chosen by its creator. The Stories are drawn with a lot of help from AI. The 3D pieces are generated with AI and directed shot by shot. White Ronin is made with code.</p>
+</section>
+
+<dialog id="card" aria-labelledby="ct">
+  <img id="ci" alt="">
+  <div class="info"><p id="cw"></p><h3 id="ct"></h3><p id="cd"></p>
+  <div class="row"><a class="btn" id="cb"></a><button class="plain" id="more" data-en="Next" data-es="Siguiente">Next</button><button class="plain" id="shut" data-en="Close" data-es="Cerrar">Close</button></div></div>
+</dialog>
+
+<style>
 .found{background:var(--red);color:#fff;padding:clamp(56px,7vw,104px) var(--pad)}
 .found div{max-width:1240px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(340px,100%),1fr));gap:28px 72px;align-items:start}
 .found h2{font-size:clamp(32px,4vw,56px)}
@@ -262,17 +285,15 @@ dialog img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover}
 .found :focus-visible{outline-color:#fff}
 </style>
 <section class="found" id="sticker"><div>
-  <h2 data-en="Found a sticker? Welcome." data-es="¿Encontraste un sticker? Bienvenido.">Found a sticker? Welcome.</h2>
+  <h2 data-en="Have a sticker?" data-es="¿Tenés un sticker?">Have a sticker?</h2>
   <section>
-    <p data-en="Somebody on the road or on the mat thought you'd like this. Start with the Season 1 film, then pick a road." data-es="Alguien en la ruta o en el tatami pensó que te iba a gustar. Empezá por la película de la temporada 1 y después elegí un camino.">Somebody on the road or on the mat thought you'd like this. Start with the Season 1 film, then pick a road.</p>
     <p data-en="Stickers are handed out by hand at gas stations, open mats and academies. If you have one, stick it where the road can see it." data-es="Los stickers se reparten a mano, en estaciones de servicio, open mats y academias. Si tenés uno, pegalo donde lo vea el camino.">Stickers are handed out by hand at gas stations, open mats and academies. If you have one, stick it where the road can see it.</p>
-    <a class="btn" data-film href="https://youtu.be/Ri07Xvx-RaM" target="_blank" rel="noopener" data-en="Start with the film" data-es="Empezá por la película">Start with the film</a>
   </section>
 </div></section>
 <style>
 /* Each tile framed in black so stories read as separate pieces */
 .grid,.trio{gap:14px;padding:0 14px}
-.grid button,.trio a,.trio figure{border:1px solid rgba(239,233,221,.16)}
+.grid button,.grid a,.trio a,.trio figure{border:1px solid rgba(239,233,221,.16)}
 @media(max-width:760px){.grid,.trio{gap:12px;padding:0 12px}}
 </style>
 </main>
@@ -304,13 +325,14 @@ footer .row{justify-content:center}
 
 <script>
 {
-// The only two links to change when a new version of the film goes up.
+// FILM is the only link to change when a new version of the film goes up. All release times are 9:00 AM in Chicago.
 const FILM='https://youtu.be/Ri07Xvx-RaM', CHANNEL='https://www.youtube.com/@ronin.theway';
-const MUD=Date.parse('2026-12-30T00:00:00Z'), DUNE=Date.parse('2027-01-01T16:00:00Z'), DUNES='https://youtube.com/shorts/zDvhH7qiAzY';
+const MUD=Date.parse('2026-12-29T15:00:00Z'), DUNE=Date.parse('2027-01-01T15:00:00Z'), DUNES='https://youtube.com/shorts/zDvhH7qiAzY';
+const T2='https://www.youtube.com/playlist?list=PLcDI1ZDT__PU';
 const $=i=>document.getElementById(i), all=s=>document.querySelectorAll(s), root=document.documentElement;
 const S=[
  {now:1,film:1,w:['Season 1 · English','Temporada 1 · en inglés'],s:['Season 1','Temporada 1'],t:['Chicago to the Arctic Ocean','De Chicago al océano Ártico'],d:["Musashi's Book of Five Rings, ridden north to Tuktoyaktuk.",'El libro de los cinco anillos de Musashi, rumbo norte hasta Tuktoyaktuk.']},
- {now:1,w:['Season 2 · Spanish, English subtitles','Temporada 2 · en español, con subtítulos en inglés'],s:['Season 2','Temporada 2'],t:['Ruta 40, Argentina','Ruta 40, Argentina'],d:['Martín Fierro along the Andes, from Cabo Vírgenes, the southern tip of Argentina, to La Quiaca, on the border with Bolivia.','El Martín Fierro a lo largo de la cordillera, desde Cabo Vírgenes, en el extremo sur de la Argentina, hasta La Quiaca, en el límite con Bolivia.']},
+ {now:1,url:T2,w:['Season 2 · Spanish, English subtitles','Temporada 2 · en español, con subtítulos en inglés'],s:['Season 2','Temporada 2'],t:['Ruta 40, Argentina','Ruta 40, Argentina'],d:['Martín Fierro along the Andes, from Cabo Vírgenes, the southern tip of Argentina, to La Quiaca, on the border with Bolivia.','El Martín Fierro a lo largo de la cordillera, desde Cabo Vírgenes, en el extremo sur de la Argentina, hasta La Quiaca, en el límite con Bolivia.']},
  {now:1,w:['Season 3 · Portuguese · Mondays from Dec 28','Temporada 3 · en portugués · los lunes desde el 28/12'],s:['From Dec 28','Desde el 28/12'],t:['Brazil: Belém to Rio','Brasil: de Belém a Río'],d:['Ronin follows the trail of the man who brought jiu jitsu to Brazil.','Ronin sigue el rastro del hombre que llevó el jiu jitsu a Brasil.']},
  {img:'poster_andes.jpg',s:['The origin','El origen'],w:['Between seasons 3 and 4 · coming soon','Entre las temporadas 3 y 4 · próximamente'],t:['Los Andes, 1996','Los Andes, 1996'],d:['Two friends, two old bikes and the mountains in winter. What happened there is why he travels alone.','Dos amigos, dos motos viejas y la montaña en invierno. Lo que pasó ahí explica por qué viaja solo.']},
  {w:['Season 4 · coming soon','Temporada 4 · próximamente'],t:['Spain: Mallorca to Barcelona','España: de Mallorca a Barcelona'],d:['Night roads and open mats across Spain. The last roll is the one you remember.','Rutas de noche y open mats por España. El último roll es el que te queda.']},
@@ -337,14 +359,18 @@ function render(){
   for(const a of all('[data-film]'))link(a,FILM);
   for(const a of all('[data-channel]'))link(a,CHANNEL);
   for(const a of all('[data-dune]'))link(a,Date.now()<DUNE?CHANNEL:DUNES);
-  $('grid').innerHTML=S.map((s,i)=>`<button data-i="${i}" aria-haspopup="dialog"><img src="${s.img}" alt="" loading="lazy"><span class="cap"><b>${s.t[l]}</b><i>${(s.s||T.soon)[l]}</i></span></button>`).join('');
+  const dunes=Date.now()>=DUNE;
+  $('now').innerHTML=S.filter(s=>s.now&&!s.film).map(s=>`<a href="${s.url||CHANNEL}" target="_blank" rel="noopener"><img src="${s.img}" alt="" loading="lazy"><span class="cap"><b>${s.t[l]}</b><i>${s.w[l]}</i></span></a>`).join('')
+    +(dunes?`<a class="wide" href="${DUNES}" target="_blank" rel="noopener"><img src="tres_desierto.jpg" alt="" loading="lazy" style="object-position:50% 25%"><span class="cap"><b>${['The dunes','Las dunas'][l]}</b><i>${['Ronin 3D · no words','Ronin 3D · sin palabras'][l]}</i></span></a>`:'');
+  for(const a of all('[data-dune]'))a.hidden=dunes;
+  $('grid').innerHTML=S.map((s,i)=>s.now?'':`<button data-i="${i}" aria-haspopup="dialog"><img src="${s.img}" alt="" loading="lazy"><span class="cap"><b>${s.t[l]}</b><i>${(s.s||T.soon)[l]}</i></span></button>`).join('');
   $('lang').textContent=l?'EN':'ES'; $('lang').setAttribute('aria-label',l?'Switch to English':'Cambiar a español');
   if($('card').open)card();
 }
 render();
 $('lang').onclick=()=>{lang=L()?'en':'es';try{localStorage.setItem('ronin_lang',lang)}catch(e){}render()};
 $('grid').onclick=e=>{const b=e.target.closest('button');if(!b)return;at=+b.dataset.i;card();$('card').showModal()};
-$('next').onclick=()=>{at=(at+1)%S.length;card();$('card').scrollTop=0};
+$('more').onclick=()=>{do at=(at+1)%S.length;while(S[at].now);card();$('card').scrollTop=0};
 $('shut').onclick=()=>$('card').close();
 $('card').onclick=e=>{if(e.target===$('card'))$('card').close()};
 const menu=o=>{root.classList.toggle('open',o);$('menu').setAttribute('aria-expanded',o);$('menu').textContent=o?['Close','Cerrar'][L()]:$('menu').dataset[lang]};
