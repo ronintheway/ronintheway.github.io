@@ -211,7 +211,7 @@ dialog img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover}
     <a href="#watch"><img src="poster_classic.jpg" alt="" loading="lazy" style="object-position:50% 0"><span><b>Ronin Classic</b><i data-en="Eight seasons across the world, one country at a time." data-es="Ocho temporadas por el mundo, un país por vez.">Eight seasons across the world, one country at a time.</i><em data-en="Two seasons to watch now" data-es="Dos temporadas para ver ya">Two seasons to watch now</em></span></a>
     <a href="#stories"><img src="poster_cuentos.jpg" alt="" loading="lazy" style="object-position:50% 0"><span><b data-en="Ronin Stories" data-es="Ronin Cuentos">Ronin Stories</b><i data-en="Old tales of monks and warriors, one minute each." data-es="Cuentos antiguos de monjes y guerreros, de un minuto cada uno.">Old tales of monks and warriors, one minute each.</i><em data-en="Coming soon" data-es="Próximamente">Coming soon</em></span></a>
     <a href="#three"><img src="poster_tres_d.jpg" alt="" loading="lazy" style="object-position:50% 0"><span><b>Ronin 3D</b><i data-en="The same rider, with weight, dust and light. No words." data-es="El mismo motociclista, con peso, polvo y luz. Sin palabras.">The same rider, with weight, dust and light. No words.</i><em data-en="One to watch now" data-es="Una para ver ya" data-dune-en="From January 1" data-dune-es="Desde el 1 de enero">Coming soon</em></span></a>
-    <figure><img src="poster_blanco.jpg" alt="" loading="lazy" style="object-position:50% 0"><span><b data-en="White Ronin" data-es="Ronin blanco">White Ronin</b><i data-en="One minute stories in black, white and red." data-es="Historias de un minuto en negro, blanco y rojo.">One minute stories in black, white and red.</i><em data-en="Coming soon" data-es="Próximamente">Coming soon</em></span></figure>
+    <a href="#white"><img src="poster_blanco.jpg" alt="" loading="lazy" style="object-position:50% 0"><span><b data-en="White Ronin" data-es="Ronin blanco">White Ronin</b><i data-en="One minute stories in black, white and red." data-es="Historias de un minuto en negro, blanco y rojo.">One minute stories in black, white and red.</i><em data-en="One to watch now" data-es="Una para ver ya" data-post-en="First story: February 10" data-post-es="Primera historia: 10 de febrero">First story: February 10</em></span></a>
   </div>
 </section>
 
@@ -225,6 +225,12 @@ dialog img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover}
 @media(max-width:760px){.book{grid-template-columns:minmax(0,1fr)}.book img{aspect-ratio:1/1;min-height:0;object-position:50% 40%}}
 </style>
 <style>
+.white{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);margin:clamp(40px,5vw,64px) 14px 0;background:#17171a}
+.white img{display:block;width:100%;height:100%;object-fit:cover;aspect-ratio:1/1;max-height:520px}
+.white div{padding:clamp(28px,4vw,64px);display:grid;align-content:center;justify-items:start;gap:14px}
+.white h4{margin:0;font-weight:300;font-size:clamp(30px,3.4vw,48px);line-height:1.15}.white p{font-size:19px}.white p:first-child{font-size:17px;color:var(--mute)}.white .when{font-weight:500}
+.det .white{margin:14px 0 0}
+@media(max-width:760px){.white{grid-template-columns:minmax(0,1fr);margin:36px 12px 0}.det .white{margin:12px 0 0}}
 .next{padding-top:var(--gap)}
 .next h3{padding:clamp(44px,5vw,72px) 24px 20px;text-align:center;font-size:clamp(25px,2.6vw,38px)}
 .next .grid{grid-template-columns:repeat(3,minmax(0,1fr))}
@@ -240,6 +246,13 @@ dialog img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover}
 </style>
 <section class="tales next" id="next">
   <header style="padding-bottom:0"><h2 data-en="Coming next" data-es="Lo que viene">Coming next</h2><p data-en="Not out yet. Subscribe and YouTube will tell you." data-es="Todavía no salió. Suscribite y YouTube te avisa.">Not out yet. Subscribe and YouTube will tell you.</p></header>
+  <article class="white" id="white"><img src="blanco_postes.jpg" width="900" height="900" alt="" loading="lazy"><div>
+    <p data-en="White Ronin · one minute" data-es="Ronin blanco · un minuto" data-post-en="White Ronin · ready to premiere" data-post-es="Ronin blanco · lista para estrenar">White Ronin · ready to premiere</p>
+    <h4 data-en="The Telephone Poles" data-es="Los postes">The Telephone Poles</h4>
+    <p data-en="No sky. No ground. Only poles, one after another." data-es="Ni cielo. Ni suelo. Solo postes, uno detrás de otro.">No sky. No ground. Only poles, one after another.</p>
+    <p class="when" data-en="Out since February 10, 2027" data-es="Se estrenó el 10 de febrero de 2027" data-post-en="Premieres February 10, 2027, 9:00 AM (Chicago)" data-post-es="Se estrena el 10 de febrero de 2027, 9:00 (Chicago)">Premieres February 10, 2027, 9:00 AM (Chicago)</p>
+    <a class="btn" data-channel data-en="Watch on YouTube" data-es="Ver en YouTube" data-post-en="Subscribe on YouTube" data-post-es="Suscribite en YouTube">Subscribe on YouTube</a>
+  </div></article>
   <h3 id="seasons" data-en="Ronin Classic: the roads ahead" data-es="Ronin Classic: los caminos que faltan">Ronin Classic: the roads ahead</h3>
   <div class="grid" id="grid"></div>
   <h3 id="stories" data-en="Ronin Stories: six old tales" data-es="Ronin Cuentos: seis cuentos antiguos">Ronin Stories: six old tales</h3>
@@ -328,6 +341,7 @@ footer .row{justify-content:center}
 // FILM is the only link to change when a new version of the film goes up. All release times are 9:00 AM in Chicago.
 const FILM='https://youtu.be/Ri07Xvx-RaM', CHANNEL='https://www.youtube.com/@ronin.theway';
 const MUD=Date.parse('2026-12-29T15:00:00Z'), DUNE=Date.parse('2027-01-01T15:00:00Z'), DUNES='https://youtube.com/shorts/zDvhH7qiAzY';
+const POST=Date.parse('2027-02-10T15:00:00Z'); // White Ronin, first story
 const T2='https://www.youtube.com/playlist?list=PLcDI1ZDT__PU';
 const $=i=>document.getElementById(i), all=s=>document.querySelectorAll(s), root=document.documentElement;
 const S=[
@@ -355,10 +369,11 @@ function card(){
 function render(){
   const l=L();
   root.lang=lang;
-  for(const e of all('[data-en]')){const l2=l?'Es':'En',p=Date.now()<MUD&&e.dataset['mud'+l2]||Date.now()<DUNE&&e.dataset['dune'+l2];e.textContent=p||e.dataset[lang]}
+  for(const e of all('[data-en]')){const l2=l?'Es':'En',p=Date.now()<MUD&&e.dataset['mud'+l2]||Date.now()<DUNE&&e.dataset['dune'+l2]||Date.now()<POST&&e.dataset['post'+l2];e.textContent=p||e.dataset[lang]}
   for(const a of all('[data-film]'))link(a,FILM);
   for(const a of all('[data-channel]'))link(a,CHANNEL);
   for(const a of all('[data-dune]'))link(a,Date.now()<DUNE?CHANNEL:DUNES);
+  if(Date.now()>=POST)$('detours').append($('white'));
   const dunes=Date.now()>=DUNE;
   $('now').innerHTML=S.filter(s=>s.now&&!s.film).map(s=>`<a href="${s.url||CHANNEL}" target="_blank" rel="noopener"><img src="${s.img}" alt="" loading="lazy"><span class="cap"><b>${s.t[l]}</b><i>${s.w[l]}</i></span></a>`).join('')
     +(dunes?`<a class="wide" href="${DUNES}" target="_blank" rel="noopener"><img src="tres_desierto.jpg" alt="" loading="lazy" style="object-position:50% 25%"><span class="cap"><b>${['The dunes','Las dunas'][l]}</b><i>${['Ronin 3D · no words','Ronin 3D · sin palabras'][l]}</i></span></a>`:'');
