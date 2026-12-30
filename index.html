@@ -162,6 +162,13 @@ dialog img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover}
 @media(max-width:900px){.det article{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="det" id="detours">
+  <article class="white" id="bolivia" hidden><img src="bolivia.jpg" width="800" height="800" alt="" loading="lazy"><div>
+    <p data-en="Ronin 3D · two minutes, no dialogue" data-es="Ronin 3D · dos minutos, sin diálogos">Ronin 3D · two minutes, no dialogue</p>
+    <h3>Bolivia</h3>
+    <p data-en="He falls alone in the mud. It takes a whole bus to get him back on the road." data-es="Se cae solo en el barro. Hace falta un micro entero para que vuelva a la ruta.">He falls alone in the mud. It takes a whole bus to get him back on the road.</p>
+    <p data-en="From the jungle up to the mountains, then across the salt." data-es="De la selva a la montaña, y de ahí a la sal.">From the jungle up to the mountains, then across the salt.</p>
+    <a class="btn" id="boliviago" data-en="Watch on YouTube" data-es="Ver en YouTube">Watch on YouTube</a>
+  </div></article>
   <article><img src="poster_desvios.jpg" width="1600" height="900" loading="lazy" alt="" id="mudimg"><div>
     <p data-en="A short story on its own · one minute" data-es="Una historia corta aparte · un minuto" data-mud-en="A short story on its own · December 29, 9:00 AM (Chicago)" data-mud-es="Una historia corta aparte · 29 de diciembre, 9:00 (Chicago)">A short story on its own · one minute</p>
     <h3 data-en="The Mud" data-es="El barro">The Mud</h3>
@@ -229,8 +236,8 @@ dialog img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover}
 .white img{display:block;width:100%;height:100%;object-fit:cover;aspect-ratio:1/1;max-height:520px}
 .white div{padding:clamp(28px,4vw,64px);display:grid;align-content:center;justify-items:start;gap:14px}
 .white h4{margin:0;font-weight:300;font-size:clamp(30px,3.4vw,48px);line-height:1.15}.white p{font-size:19px}.white p:first-child{font-size:17px;color:var(--mute)}.white .when{font-weight:500}
-.det .white{margin:14px 0 0}
-@media(max-width:760px){.white{grid-template-columns:minmax(0,1fr);margin:36px 12px 0}.det .white{margin:12px 0 0}}
+.det .white{grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);margin:0 0 14px}.det .white img{aspect-ratio:1/1}#white{scroll-margin-top:72px}
+@media(max-width:760px){.white{grid-template-columns:minmax(0,1fr);margin:36px 12px 0}.det .white{grid-template-columns:minmax(0,1fr);margin:0 0 12px}}
 .next{padding-top:var(--gap)}
 .next h3{padding:clamp(44px,5vw,72px) 24px 20px;text-align:center;font-size:clamp(25px,2.6vw,38px)}
 .next .grid{grid-template-columns:repeat(3,minmax(0,1fr))}
@@ -342,6 +349,7 @@ footer .row{justify-content:center}
 const FILM='https://youtu.be/Ri07Xvx-RaM', CHANNEL='https://www.youtube.com/@ronin.theway';
 const MUD=Date.parse('2026-12-29T15:00:00Z'), DUNE=Date.parse('2027-01-01T15:00:00Z'), DUNES='https://youtube.com/shorts/zDvhH7qiAzY';
 const POST=Date.parse('2027-02-10T15:00:00Z'); // White Ronin, first story
+const BOLI=Date.parse('2027-01-03T15:00:00Z'), BOLIVIA='https://youtube.com/shorts/w0eIEbXR7wQ'; // Ronin 3D, Bolivia: hidden until BOLI
 const T2='https://www.youtube.com/playlist?list=PLcDI1ZDT__PU';
 const $=i=>document.getElementById(i), all=s=>document.querySelectorAll(s), root=document.documentElement;
 const S=[
@@ -373,7 +381,8 @@ function render(){
   for(const a of all('[data-film]'))link(a,FILM);
   for(const a of all('[data-channel]'))link(a,CHANNEL);
   for(const a of all('[data-dune]'))link(a,Date.now()<DUNE?CHANNEL:DUNES);
-  if(Date.now()>=POST)$('detours').append($('white'));
+  if(Date.now()>=POST)$('detours').prepend($('white'));
+  $('bolivia').hidden=Date.now()<BOLI; link($('boliviago'),BOLIVIA);
   const dunes=Date.now()>=DUNE;
   $('now').innerHTML=S.filter(s=>s.now&&!s.film).map(s=>`<a href="${s.url||CHANNEL}" target="_blank" rel="noopener"><img src="${s.img}" alt="" loading="lazy"><span class="cap"><b>${s.t[l]}</b><i>${s.w[l]}</i></span></a>`).join('')
     +(dunes?`<a class="wide" href="${DUNES}" target="_blank" rel="noopener"><img src="tres_desierto.jpg" alt="" loading="lazy" style="object-position:50% 25%"><span class="cap"><b>${['The dunes','Las dunas'][l]}</b><i>${['Ronin 3D · no words','Ronin 3D · sin palabras'][l]}</i></span></a>`:'');
