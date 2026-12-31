@@ -162,6 +162,13 @@ dialog img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover}
 @media(max-width:900px){.det article{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="det" id="detours">
+  <article class="white" id="t2film"><img src="pelicula_t2.jpg" width="800" height="800" alt="" loading="lazy"><div>
+    <p data-en="Season 2 · the complete film · 8 minutes" data-es="Temporada 2 · la película completa · 8 minutos">Season 2 · the complete film · 8 minutes</p>
+    <h3>Martín Fierro</h3>
+    <p data-en="From Cabo Vírgenes to La Quiaca: five thousand kilometers of Route 40 and seven fights in ink." data-es="De Cabo Vírgenes a La Quiaca: cinco mil kilómetros de Ruta 40 y siete combates en tinta.">From Cabo Vírgenes to La Quiaca: five thousand kilometers of Route 40 and seven fights in ink.</p>
+    <p class="when" data-en="Premieres January 2, 2027, 9:00 AM (Chicago)" data-es="Se estrena el 2 de enero de 2027, 9:00 (Chicago)">Premieres January 2, 2027, 9:00 AM (Chicago)</p>
+    <a class="btn" id="t2go"></a>
+  </div></article>
   <article class="white" id="bolivia" hidden><img src="bolivia.jpg" width="800" height="800" alt="" loading="lazy"><div>
     <p data-en="Ronin 3D · two minutes, no dialogue" data-es="Ronin 3D · dos minutos, sin diálogos">Ronin 3D · two minutes, no dialogue</p>
     <h3>Bolivia</h3>
@@ -396,6 +403,7 @@ const A=[
  ["2027-02-14T15:00Z", "7StNGub3ufs", "muro", ["The Wall", "El muro"], ["A grandmother paints the wall with a hen’s feather and asks Ronin where he comes from. He tells her. She paints in silence.", "Una abuela pinta la pared con una pluma de gallina y le pregunta a Ronin de dónde viene. Él le cuenta. Ella pinta callada."]]
 ];
 const T2='https://www.youtube.com/playlist?list=PLcDI1ZDT__PU';
+const T2F=Date.parse('2027-01-02T15:00:00Z'), T2FILM=''; // Season 2 film: premiere card until T2F, then the video (T2FILM holds its YouTube link)
 const $=i=>document.getElementById(i), all=s=>document.querySelectorAll(s), root=document.documentElement;
 const S=[
  {now:1,film:1,w:['Season 1 · English','Temporada 1 · en inglés'],s:['Season 1','Temporada 1'],t:['Chicago to the Arctic Ocean','De Chicago al océano Ártico'],d:["Musashi's Book of Five Rings, ridden north to Tuktoyaktuk.",'El libro de los cinco anillos de Musashi, rumbo norte hasta Tuktoyaktuk.']},
@@ -442,6 +450,7 @@ function render(){
   $('whiteline').textContent=k?['New stories every week','Historias nuevas todas las semanas'][l]:['First story: December 31','Primera historia: 31 de diciembre'][l];
   for(const a of all('a[href="#white"],a[href="#whitenow"]'))a.href=k?'#whitenow':'#white';
   $('bolivia').hidden=Date.now()<BOLI; link($('boliviago'),BOLIVIA);
+  {const out=Date.now()>=T2F&&T2FILM, f=$('t2film'), go=$('t2go'); f.querySelector('.when').hidden=Date.now()>=T2F; go.textContent=(out?T.watch:T.follow)[l]; link(go,out?T2FILM:CHANNEL)}
   const dunes=Date.now()>=DUNE;
   $('now').innerHTML=S.filter(s=>s.now&&!s.film).map(s=>`<a href="${s.url||CHANNEL}" target="_blank" rel="noopener"><img src="${s.img}" alt="" loading="lazy"><span class="cap"><b>${s.t[l]}</b><i>${s.w[l]}</i></span></a>`).join('')
     +(dunes?`<a class="wide" href="${DUNES}" target="_blank" rel="noopener"><img src="tres_desierto.jpg" alt="" loading="lazy" style="object-position:50% 25%"><span class="cap"><b>${['The dunes','Las dunas'][l]}</b><i>${['Ronin 3D · no words','Ronin 3D · sin palabras'][l]}</i></span></a>`:'');
