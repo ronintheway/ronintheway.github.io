@@ -215,6 +215,25 @@ dialog img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover}
 </section>
 
 <style>
+.diary{padding:var(--gap) 24px 0;display:grid;justify-items:center;gap:18px;text-align:center}
+.diary p{max-width:560px;color:var(--soft)}
+.diary form{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;width:min(560px,100%)}
+.diary label{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.diary input{flex:1 1 260px;min-height:52px;padding:0 16px;font:inherit;font-size:16px;background:#17171A;color:#fff;border:1px solid #9F9B94;border-radius:0}
+.diary .fine{font-size:14px}
+</style>
+<section class="diary" id="diary">
+  <h2 data-en="Ronin's diary" data-es="La bitácora de Ronin">Ronin's diary</h2>
+  <p data-en="One lesson from the road and the mat, every week, in your inbox." data-es="Una lección de la ruta y el tatami, cada semana, en tu correo.">One lesson from the road and the mat, every week, in your inbox.</p>
+  <form action="https://app.kit.com/forms/10413289/subscriptions" method="post" target="_blank" rel="noopener">
+    <label for="diary-email" data-en="Your email" data-es="Tu correo">Your email</label>
+    <input type="email" id="diary-email" name="email_address" required autocomplete="email" placeholder="you@example.com">
+    <button class="btn" type="submit" data-en="Send me the lessons" data-es="Quiero las lecciones">Send me the lessons</button>
+  </form>
+  <p class="fine" data-en="Free. One email a week. Leave whenever you want." data-es="Gratis. Un correo por semana. Te das de baja cuando quieras.">Free. One email a week. Leave whenever you want.</p>
+</section>
+
+<style>
 .ways{padding-top:var(--gap)}
 .ways header,.tales header{max-width:760px;margin:0 auto;padding:0 24px clamp(40px,5vw,64px);text-align:center;display:grid;gap:16px}
 .ways header p,.tales header p{color:var(--soft)}
