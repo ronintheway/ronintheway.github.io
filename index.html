@@ -169,6 +169,13 @@ dialog img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover}
     <p data-en="From the jungle up to the mountains, then across the salt." data-es="De la selva a la montaña, y de ahí a la sal.">From the jungle up to the mountains, then across the salt.</p>
     <a class="btn" id="boliviago" data-en="Watch on YouTube" data-es="Ver en YouTube">Watch on YouTube</a>
   </div></article>
+  <article class="white" id="whitenow" hidden><img src="blanco_medianoche.jpg" width="800" height="800" alt="" loading="lazy"><div>
+    <p></p>
+    <h3></h3>
+    <p></p>
+    <p class="when"></p>
+    <a class="btn"></a>
+  </div></article>
   <article><img src="poster_desvios.jpg" width="1600" height="900" loading="lazy" alt="" id="mudimg"><div>
     <p data-en="A short story on its own · one minute" data-es="Una historia corta aparte · un minuto" data-mud-en="A short story on its own · December 29, 9:00 AM (Chicago)" data-mud-es="Una historia corta aparte · 29 de diciembre, 9:00 (Chicago)">A short story on its own · one minute</p>
     <h3 data-en="The Mud" data-es="El barro">The Mud</h3>
@@ -217,8 +224,8 @@ dialog img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover}
   <div class="trio cuatro">
     <a href="#watch"><img src="poster_classic.jpg" alt="" loading="lazy" style="object-position:50% 0"><span><b>Ronin Classic</b><i data-en="Eight seasons across the world, one country at a time." data-es="Ocho temporadas por el mundo, un país por vez.">Eight seasons across the world, one country at a time.</i><em data-en="Two seasons to watch now" data-es="Dos temporadas para ver ya">Two seasons to watch now</em></span></a>
     <a href="#stories"><img src="poster_cuentos.jpg" alt="" loading="lazy" style="object-position:50% 0"><span><b data-en="Ronin Stories" data-es="Ronin Cuentos">Ronin Stories</b><i data-en="Old tales of monks and warriors, one minute each." data-es="Cuentos antiguos de monjes y guerreros, de un minuto cada uno.">Old tales of monks and warriors, one minute each.</i><em data-en="Coming soon" data-es="Próximamente">Coming soon</em></span></a>
-    <a href="#three"><img src="poster_tres_d.jpg" alt="" loading="lazy" style="object-position:50% 0"><span><b>Ronin 3D</b><i data-en="The same rider, with weight, dust and light. No words." data-es="El mismo motociclista, con peso, polvo y luz. Sin palabras.">The same rider, with weight, dust and light. No words.</i><em data-en="One to watch now" data-es="Una para ver ya" data-dune-en="From January 1" data-dune-es="Desde el 1 de enero">Coming soon</em></span></a>
-    <a href="#white"><img src="poster_blanco.jpg" alt="" loading="lazy" style="object-position:50% 0"><span><b data-en="White Ronin" data-es="Ronin blanco">White Ronin</b><i data-en="One minute stories in black, white and red." data-es="Historias de un minuto en negro, blanco y rojo.">One minute stories in black, white and red.</i><em data-en="One to watch now" data-es="Una para ver ya" data-post-en="First story: February 10" data-post-es="Primera historia: 10 de febrero">First story: February 10</em></span></a>
+    <a href="#three"><img src="poster_tres_d.jpg" alt="" loading="lazy" style="object-position:50% 0"><span><b>Ronin 3D</b><i data-en="The same rider, with weight, dust and light. No words." data-es="El mismo motociclista, con peso, polvo y luz. Sin palabras.">The same rider, with weight, dust and light. No words.</i><em data-en="Two to watch now" data-es="Dos para ver ya" data-dune-en="From January 1" data-dune-es="Desde el 1 de enero" data-boli-en="One to watch now" data-boli-es="Una para ver ya">Coming soon</em></span></a>
+    <a href="#white"><img src="poster_blanco.jpg" alt="" loading="lazy" style="object-position:50% 0"><span><b data-en="White Ronin" data-es="Ronin blanco">White Ronin</b><i data-en="One minute stories in black, white and red." data-es="Historias de un minuto en negro, blanco y rojo.">One minute stories in black, white and red.</i><em id="whiteline">First story: December 31</em></span></a>
   </div>
 </section>
 
@@ -235,14 +242,14 @@ dialog img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover}
 .white{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);margin:clamp(40px,5vw,64px) 14px 0;background:#17171a}
 .white img{display:block;width:100%;height:100%;object-fit:cover;aspect-ratio:1/1;max-height:520px}
 .white div{padding:clamp(28px,4vw,64px);display:grid;align-content:center;justify-items:start;gap:14px}
-.white h4{margin:0;font-weight:300;font-size:clamp(30px,3.4vw,48px);line-height:1.15}.white p{font-size:19px}.white p:first-child{font-size:17px;color:var(--mute)}.white .when{font-weight:500}
-.det .white{grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);margin:0 0 14px}.det .white img{aspect-ratio:1/1}#white{scroll-margin-top:72px}
+.next .white h3,.white h3{margin:0;padding:0;text-align:left;font-size:clamp(30px,3.4vw,48px);line-height:1.15}.white p{font-size:19px}.white p:first-child{font-size:17px;color:var(--mute)}.white .when{font-weight:500}
+.det .white{grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);margin:0 0 14px}.det .white img{aspect-ratio:1/1}#white,#whitenow{scroll-margin-top:72px}
 @media(max-width:760px){.white{grid-template-columns:minmax(0,1fr);margin:36px 12px 0}.det .white{grid-template-columns:minmax(0,1fr);margin:0 0 12px}}
 .next{padding-top:var(--gap)}
 .next h3{padding:clamp(44px,5vw,72px) 24px 20px;text-align:center;font-size:clamp(25px,2.6vw,38px)}
 .next .grid{grid-template-columns:repeat(3,minmax(0,1fr))}
 .next .grid button:last-child{grid-column:auto;aspect-ratio:16/9}
-.next .trio a,.next .trio figure{aspect-ratio:4/3}
+.next .trio a,.next .trio figure{aspect-ratio:4/3}.next .trio.dos{grid-template-columns:repeat(2,minmax(0,1fr))}.next .trio.dos figure{aspect-ratio:3/2}@media(max-width:760px){.next .trio.dos figure{aspect-ratio:3/4}}
 .cuentos{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);margin:0 14px;background:#17171a}
 .cuentos img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 40%;aspect-ratio:4/3}
 .cuentos ul{list-style:none;margin:0;padding:clamp(22px,3vw,44px);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 32px;align-content:center}
@@ -253,13 +260,18 @@ dialog img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover}
 </style>
 <section class="tales next" id="next">
   <header style="padding-bottom:0"><h2 data-en="Coming next" data-es="Lo que viene">Coming next</h2><p data-en="Not out yet. Subscribe and YouTube will tell you." data-es="Todavía no salió. Suscribite y YouTube te avisa.">Not out yet. Subscribe and YouTube will tell you.</p></header>
-  <article class="white" id="white"><img src="blanco_postes.jpg" width="900" height="900" alt="" loading="lazy"><div>
-    <p data-en="White Ronin · one minute" data-es="Ronin blanco · un minuto" data-post-en="White Ronin · ready to premiere" data-post-es="Ronin blanco · lista para estrenar">White Ronin · ready to premiere</p>
-    <h4 data-en="The Telephone Poles" data-es="Los postes">The Telephone Poles</h4>
-    <p data-en="No sky. No ground. Only poles, one after another." data-es="Ni cielo. Ni suelo. Solo postes, uno detrás de otro.">No sky. No ground. Only poles, one after another.</p>
-    <p class="when" data-en="Out since February 10, 2027" data-es="Se estrenó el 10 de febrero de 2027" data-post-en="Premieres February 10, 2027, 9:00 AM (Chicago)" data-post-es="Se estrena el 10 de febrero de 2027, 9:00 (Chicago)">Premieres February 10, 2027, 9:00 AM (Chicago)</p>
-    <a class="btn" data-channel data-en="Watch on YouTube" data-es="Ver en YouTube" data-post-en="Subscribe on YouTube" data-post-es="Suscribite en YouTube">Subscribe on YouTube</a>
+  <article class="white" id="white" hidden><img src="blanco_postes.jpg" width="800" height="800" alt="" loading="lazy"><div>
+    <p></p>
+    <h3></h3>
+    <p></p>
+    <p class="when"></p>
+    <a class="btn"></a>
   </div></article>
+  <h3 id="years" data-en="Other years on the road" data-es="Otros años en la ruta">Other years on the road</h3>
+  <div class="trio dos">
+    <figure><img src="africa.jpg" alt="" loading="lazy"><span><b>Burkina Faso, 1986</b><i data-en="Five chapters. Sundays, January 17 to February 14" data-es="Cinco capítulos. Domingos, del 17 de enero al 14 de febrero">Five chapters. Sundays, January 17 to February 14</i></span></figure>
+    <figure><img src="chicago.jpg" alt="" loading="lazy" style="object-position:50% 35%"><span><b>Chicago, 1930</b><i data-en="February 2027" data-es="Febrero de 2027">February 2027</i></span></figure>
+  </div>
   <h3 id="seasons" data-en="Ronin Classic: the roads ahead" data-es="Ronin Classic: los caminos que faltan">Ronin Classic: the roads ahead</h3>
   <div class="grid" id="grid"></div>
   <h3 id="stories" data-en="Ronin Stories: six old tales" data-es="Ronin Cuentos: seis cuentos antiguos">Ronin Stories: six old tales</h3>
@@ -348,8 +360,27 @@ footer .row{justify-content:center}
 // FILM is the only link to change when a new version of the film goes up. All release times are 9:00 AM in Chicago.
 const FILM='https://youtu.be/Ri07Xvx-RaM', CHANNEL='https://www.youtube.com/@ronin.theway';
 const MUD=Date.parse('2026-12-29T15:00:00Z'), DUNE=Date.parse('2027-01-01T15:00:00Z'), DUNES='https://youtube.com/shorts/zDvhH7qiAzY';
-const POST=Date.parse('2027-02-10T15:00:00Z'); // White Ronin, first story
 const BOLI=Date.parse('2027-01-03T15:00:00Z'), BOLIVIA='https://youtube.com/shorts/w0eIEbXR7wQ'; // Ronin 3D, Bolivia: hidden until BOLI
+// White Ronin, in order: premiere, YouTube id, image, title, text. The latest one shows in Watch now and the following one in Coming next.
+const W=[
+ ["2027-01-01T00:00Z", "AcgXo8Urdvw", "medianoche", ["Midnight on the Road", "Medianoche en el camino"], ["Last night of the year. Ronin stops the bike in the snow, and the road lights up one lantern at a time.", "Última noche del año. Ronin para la moto en la nieve y el camino se enciende de a un farol."]],
+ ["2027-01-05T15:00Z", "WAsVXrq4nn4", "cuenco", ["Wash Your Bowl", "Lavá tu cuenco"], ["A student asks Ronin for the technique he doesn’t teach. Ronin throws him a rag.", "Un alumno le pide a Ronin la técnica que no enseña. Ronin le tira un trapo."]],
+ ["2027-01-12T15:00Z", "AmijJxqODj8", "mente", ["The Mind That Does Not Stop", "La mente que no se detiene"], ["A gravel road, rain and a hole. The student can’t stop looking at it.", "Un camino de ripio, lluvia y un pozo. El alumno no puede dejar de mirarlo."]],
+ ["2027-01-19T15:00Z", "jcF8tqKoIkQ", "luna", ["The Moon in the Window", "La luna en la ventana"], ["At night, someone goes through Ronin’s saddlebags. Ronin is not asleep.", "De noche, alguien revuelve las alforjas de Ronin. Ronin no duerme."]],
+ ["2027-01-26T15:00Z", "YOh0ODwRH3s", "viento", ["Not the Wind, Not the Flag", "Ni el viento ni la bandera"], ["Two riders argue about why a scarf is moving. Ronin is asleep.", "Dos motociclistas discuten por qué se mueve una bufanda. Ronin está durmiendo."]],
+ ["2027-02-02T15:00Z", "xrENdFSitW4", "cafe", ["Have a Coffee", "Tomate un café"], ["One is on a first trip. The other has ridden every road. Ronin gives them the same answer.", "Uno sale por primera vez. Otro ya hizo todas las rutas. Ronin les contesta lo mismo."]],
+ ["2027-02-10T15:00Z", "7MeQYftaybg", "postes", ["The Lampposts", "Los postes"], ["Snow, fog and a line of posts someone planted long ago. Then one is missing.", "Nieve, niebla y una fila de postes que alguien plantó hace mucho. De pronto falta uno."]],
+ ["2027-02-16T15:00Z", "ht4F-aBBiA8", "despierto", ["Are You Awake?", "¿Estás despierto?"], ["Fog, a parked motorcycle and one question before setting off.", "Niebla, una moto parada y una pregunta antes de arrancar."]],
+ ["2027-02-23T15:00Z", "jdyJ7FZC--4", "nadie", ["No One on the Road", "Nadie en el camino"], ["A fallen road marker on a road no one travels. Ronin stops.", "Una señal caída en un camino por el que no pasa nadie. Ronin frena."]],
+ ["2027-02-24T15:00Z", "0yUGOzPIeTI", "faro", ["The Lighthouse", "El faro"], ["The whole town has lost power, and so has the lighthouse. Out in the storm, there is a boat.", "Se cortó la luz en todo el pueblo, también en el faro. Afuera, en la tormenta, hay un barco."]],
+ ["2027-03-03T15:00Z", "2uxl-4a-uT8", "tinta", ["The Ink", "La tinta"], ["A blank sheet and a wheel that paints the road. Halfway across, the ink runs dry.", "Una hoja en blanco y una rueda que pinta el camino. A mitad de la hoja, la tinta se seca."]],
+ ["2027-03-10T15:00Z", "Z8FJSayCh1g", "ventana", ["The Window", "La ventana"], ["A huge city, a cold night and hundreds of lit windows. Nobody looks at the street. Almost nobody.", "Una ciudad enorme, una noche fría y cientos de ventanas encendidas. Nadie mira la calle. O casi nadie."]],
+ ["2027-03-17T14:00Z", "LX7BaIo7IeU", "sendero", ["The Trail", "El sendero"], ["The fog has hidden the road. There is a deer among the trees, and if Ronin speeds up, it is gone.", "La niebla tapó la ruta. Entre los árboles hay un ciervo, y si Ronin acelera, se va."]],
+ ["2027-03-24T14:00Z", "lcJmUseiz7I", "senal", ["No Signal", "Sin señal"], ["A city where everything runs by itself and nobody knows why. A motorcycle that starts with a kick.", "Una ciudad donde todo funciona solo y nadie sabe para qué. Una moto que arranca con una patada."]],
+ ["2027-03-31T14:00Z", "3g-bHe9DihA", "luces", ["Two Lights", "Dos luces"], ["An old workshop on a rainy night. One works by fire, the other by cold lamplight.", "Un taller viejo, una noche de lluvia. Uno trabaja con fuego, el otro con una lámpara fría."]],
+ ["2027-04-07T14:00Z", "k8VtT98tqGk", "caer", ["Falling", "Caer"], ["The first thing they teach you on the mat is how to fall. Day 1, day 730, day 9,131.", "Lo primero que te enseñan en el tatami es a caer. Día 1, día 730, día 9.131."]],
+ ["2027-04-14T14:00Z", "qt7lg5Qdl70", "apagar", ["Lights Out", "Apagar"], ["A new moon, a mountain and a single light: his own. To see more, he has to turn it off.", "Luna nueva, una montaña y una sola luz: la suya. Para ver más, tiene que apagarla."]]
+];
 const T2='https://www.youtube.com/playlist?list=PLcDI1ZDT__PU';
 const $=i=>document.getElementById(i), all=s=>document.querySelectorAll(s), root=document.documentElement;
 const S=[
@@ -377,11 +408,19 @@ function card(){
 function render(){
   const l=L();
   root.lang=lang;
-  for(const e of all('[data-en]')){const l2=l?'Es':'En',p=Date.now()<MUD&&e.dataset['mud'+l2]||Date.now()<DUNE&&e.dataset['dune'+l2]||Date.now()<POST&&e.dataset['post'+l2];e.textContent=p||e.dataset[lang]}
+  for(const e of all('[data-en]')){const l2=l?'Es':'En',p=Date.now()<MUD&&e.dataset['mud'+l2]||Date.now()<DUNE&&e.dataset['dune'+l2]||Date.now()<BOLI&&e.dataset['boli'+l2];e.textContent=p||e.dataset[lang]}
   for(const a of all('[data-film]'))link(a,FILM);
   for(const a of all('[data-channel]'))link(a,CHANNEL);
   for(const a of all('[data-dune]'))link(a,Date.now()<DUNE?CHANNEL:DUNES);
-  if(Date.now()>=POST)$('detours').prepend($('white'));
+  const k=W.filter(w=>Date.now()>=Date.parse(w[0])).length, day=w=>new Intl.DateTimeFormat(l?'es-AR':'en-US',{timeZone:'America/Chicago',day:'numeric',month:'long',year:'numeric',hour:'numeric',minute:'2-digit',hourCycle:l?'h23':'h12'}).format(new Date(w[0])).replace(' 0',' ');
+  const white=(id,w,out)=>{const e=$(id); e.hidden=!w; if(!w)return; const [a,b,c]=e.querySelectorAll('p'), g=e.querySelector('img'), src=`blanco_${w[2]}.jpg`;
+    if(g.getAttribute('src')!==src)g.src=src;
+    a.textContent=out?['White Ronin · the latest story','Ronin blanco · la historia más nueva'][l]:['White Ronin · the next story','Ronin blanco · la próxima historia'][l];
+    e.querySelector('h3').textContent=w[3][l]; b.textContent=w[4][l]; c.hidden=out; c.textContent=['Premieres ','Se estrena el '][l]+day(w)+' (Chicago)';
+    const go=e.querySelector('a'); go.textContent=(out?T.watch:T.follow)[l]; link(go,out?'https://youtu.be/'+w[1]:CHANNEL)};
+  white('whitenow',W[k-1],true); white('white',W[k],false);
+  $('whiteline').textContent=k?['New stories every week','Historias nuevas todas las semanas'][l]:['First story: December 31','Primera historia: 31 de diciembre'][l];
+  for(const a of all('a[href="#white"],a[href="#whitenow"]'))a.href=k?'#whitenow':'#white';
   $('bolivia').hidden=Date.now()<BOLI; link($('boliviago'),BOLIVIA);
   const dunes=Date.now()>=DUNE;
   $('now').innerHTML=S.filter(s=>s.now&&!s.film).map(s=>`<a href="${s.url||CHANNEL}" target="_blank" rel="noopener"><img src="${s.img}" alt="" loading="lazy"><span class="cap"><b>${s.t[l]}</b><i>${s.w[l]}</i></span></a>`).join('')
