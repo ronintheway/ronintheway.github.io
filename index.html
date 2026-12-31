@@ -169,6 +169,12 @@ dialog img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover}
     <p data-en="From the jungle up to the mountains, then across the salt." data-es="De la selva a la montaña, y de ahí a la sal.">From the jungle up to the mountains, then across the salt.</p>
     <a class="btn" id="boliviago" data-en="Watch on YouTube" data-es="Ver en YouTube">Watch on YouTube</a>
   </div></article>
+  <article class="white" id="africanow" hidden><img src="africa_arena.jpg" width="800" height="800" alt="" loading="lazy"><div>
+    <p></p>
+    <h3></h3>
+    <p></p>
+    <a class="btn"></a>
+  </div></article>
   <article class="white" id="whitenow" hidden><img src="blanco_medianoche.jpg" width="800" height="800" alt="" loading="lazy"><div>
     <p></p>
     <h3></h3>
@@ -249,7 +255,7 @@ dialog img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover}
 .next h3{padding:clamp(44px,5vw,72px) 24px 20px;text-align:center;font-size:clamp(25px,2.6vw,38px)}
 .next .grid{grid-template-columns:repeat(3,minmax(0,1fr))}
 .next .grid button:last-child{grid-column:auto;aspect-ratio:16/9}
-.next .trio a,.next .trio figure{aspect-ratio:4/3}.next .trio.dos{grid-template-columns:repeat(2,minmax(0,1fr))}.next .trio.dos figure{aspect-ratio:3/2}@media(max-width:760px){.next .trio.dos figure{aspect-ratio:3/4}}
+.next .trio a,.next .trio figure{aspect-ratio:4/3}.next .trio.dos{grid-template-columns:repeat(2,minmax(0,1fr))}.next .trio.dos figure{aspect-ratio:3/2}.next .trio.dos figure[hidden]{display:none}.next .trio.dos figure[hidden]+figure{grid-column:1/-1;aspect-ratio:21/9}@media(max-width:760px){.next .trio.dos figure{aspect-ratio:3/4}}
 .cuentos{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);margin:0 14px;background:#17171a}
 .cuentos img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 40%;aspect-ratio:4/3}
 .cuentos ul{list-style:none;margin:0;padding:clamp(22px,3vw,44px);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 32px;align-content:center}
@@ -269,7 +275,7 @@ dialog img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover}
   </div></article>
   <h3 id="years" data-en="Other years on the road" data-es="Otros años en la ruta">Other years on the road</h3>
   <div class="trio dos">
-    <figure><img src="africa.jpg" alt="" loading="lazy"><span><b>Burkina Faso, 1986</b><i data-en="Five chapters. Sundays, January 17 to February 14" data-es="Cinco capítulos. Domingos, del 17 de enero al 14 de febrero">Five chapters. Sundays, January 17 to February 14</i></span></figure>
+    <figure id="africa"><img src="africa.jpg" alt="" loading="lazy"><span><b>Burkina Faso, 1986</b><i></i></span></figure>
     <figure><img src="chicago.jpg" alt="" loading="lazy" style="object-position:50% 35%"><span><b>Chicago, 1930</b><i data-en="February 2027" data-es="Febrero de 2027">February 2027</i></span></figure>
   </div>
   <h3 id="seasons" data-en="Ronin Classic: the roads ahead" data-es="Ronin Classic: los caminos que faltan">Ronin Classic: the roads ahead</h3>
@@ -381,6 +387,14 @@ const W=[
  ["2027-04-07T14:00Z", "k8VtT98tqGk", "caer", ["Falling", "Caer"], ["The first thing they teach you on the mat is how to fall. Day 1, day 730, day 9,131.", "Lo primero que te enseñan en el tatami es a caer. Día 1, día 730, día 9.131."]],
  ["2027-04-14T14:00Z", "qt7lg5Qdl70", "apagar", ["Lights Out", "Apagar"], ["A new moon, a mountain and a single light: his own. To see more, he has to turn it off.", "Luna nueva, una montaña y una sola luz: la suya. Para ver más, tiene que apagarla."]]
 ];
+// Burkina Faso 1986, same format as W. The latest chapter shows in Watch now; the tile in Coming next names the following one.
+const A=[
+ ["2027-01-17T15:00Z", "OTblYDCgs-I", "arena", ["The Sand", "La arena"], ["In Brazil they taught him to fall and get back up. Ronin rides into Burkina Faso to find the root, and a boy waits for him barefoot in the sand.", "En Brasil le enseñaron a caer y levantarse. Ronin cruza a Burkina Faso para conocer la raíz, y un chico lo espera descalzo en la arena."]],
+ ["2027-01-24T15:00Z", "vCCDVX9ggG4", "balafon", ["The Balafon", "El balafón"], ["From far off it sounds like water. It’s wood. An old man hands Ronin the children’s balafon, and then there is one to carry to a wedding, tied to the bike.", "De lejos parece agua. Es madera. Un viejo le da a Ronin el balafón de los nenes, y después hay que llevar uno a una boda, atado a la moto."]],
+ ["2027-01-31T15:00Z", "plFUu-bVyY8", "huella", ["The Footprint", "La huella"], ["To see an elephant, you must switch off the engine. In the morning, in the mud, there is a print on top of his own.", "Para ver un elefante hay que apagar el motor. A la mañana, en el barro, hay una huella encima de la suya."]],
+ ["2027-02-07T15:00Z", "Fih_oDpZVpU", "cabras", ["The Goats", "Las cabras"], ["A goat eats Ronin’s map. That is how he meets a family that moves with its house on its back, at the pace of the ox.", "Una cabra se come el mapa de Ronin. Así conoce a una familia que se muda con la casa a cuestas, al paso del buey."]],
+ ["2027-02-14T15:00Z", "7StNGub3ufs", "muro", ["The Wall", "El muro"], ["A grandmother paints the wall with a hen’s feather and asks Ronin where he comes from. He tells her. She paints in silence.", "Una abuela pinta la pared con una pluma de gallina y le pregunta a Ronin de dónde viene. Él le cuenta. Ella pinta callada."]]
+];
 const T2='https://www.youtube.com/playlist?list=PLcDI1ZDT__PU';
 const $=i=>document.getElementById(i), all=s=>document.querySelectorAll(s), root=document.documentElement;
 const S=[
@@ -419,6 +433,12 @@ function render(){
     e.querySelector('h3').textContent=w[3][l]; b.textContent=w[4][l]; c.hidden=out; c.textContent=['Premieres ','Se estrena el '][l]+day(w)+' (Chicago)';
     const go=e.querySelector('a'); go.textContent=(out?T.watch:T.follow)[l]; link(go,out?'https://youtu.be/'+w[1]:CHANNEL)};
   white('whitenow',W[k-1],true); white('white',W[k],false);
+  const m=A.filter(w=>Date.now()>=Date.parse(w[0])).length, ch=A[m-1], nx=A[m], af=$('africanow'), md=w=>new Intl.DateTimeFormat(l?'es-AR':'en-US',{timeZone:'America/Chicago',day:'numeric',month:'long'}).format(new Date(w[0]));
+  af.hidden=!ch; $('africa').hidden=!nx;
+  if(ch){const [a,b]=af.querySelectorAll('p'), g=af.querySelector('img'), go=af.querySelector('a'), src=`africa_${ch[2]}.jpg`;
+    if(g.getAttribute('src')!==src)g.src=src;
+    a.textContent=['Burkina Faso, 1986 · chapter ','Burkina Faso, 1986 · capítulo '][l]+m+[' of 5',' de 5'][l]; af.querySelector('h3').textContent=ch[3][l]; b.textContent=ch[4][l]; go.textContent=T.watch[l]; link(go,'https://youtube.com/shorts/'+ch[1])}
+  if(nx)$('africa').querySelector('i').textContent=ch?nx[3][l]+' · '+md(nx):['Five chapters. Sundays, January 17 to February 14','Cinco capítulos. Domingos, del 17 de enero al 14 de febrero'][l];
   $('whiteline').textContent=k?['New stories every week','Historias nuevas todas las semanas'][l]:['First story: December 31','Primera historia: 31 de diciembre'][l];
   for(const a of all('a[href="#white"],a[href="#whitenow"]'))a.href=k?'#whitenow':'#white';
   $('bolivia').hidden=Date.now()<BOLI; link($('boliviago'),BOLIVIA);
